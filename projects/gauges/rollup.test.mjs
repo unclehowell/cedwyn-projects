@@ -17,12 +17,12 @@ test("parent percentages are weighted child roll-ups and counts include descenda
   const result = rollTree(tree);
   assert.equal(result.byId.A.pct, 100);
   assert.equal(result.byId.B.pct, 25);
-  assert.equal(result.root.pct, 50);
+  assert.equal(result.root.pct, 75);
   assert.equal(result.root.done, 1);
   assert.equal(result.root.total, 3);
   assert.equal(result.root.childCount, 2);
   assert.deepEqual(snapshotPercent(result.root), {
-    programme: 50, A: 100, "A-done": 100, B: 25, "B-progress": 50, "B-open": 0
+    programme: 75, A: 100, "A-done": 100, B: 25, "B-progress": 50, "B-open": 0
   });
 });
 

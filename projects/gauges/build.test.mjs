@@ -7,6 +7,7 @@ test("GitHub issue status is mapped from state and labels", () => {
   assert.equal(statusFromIssue({ state: "open", labels: [{ name: "in-progress" }] }), "in_progress");
   assert.equal(statusFromIssue({ state: "open", labels: [{ name: "waiting" }] }), "standby");
   assert.equal(statusFromIssue({ state: "open", labels: [] }), "open");
+  assert.equal(statusFromIssue(null), "open");
 });
 
 test("month-end appends one immutable snapshot and leaves the current quarter live", () => {

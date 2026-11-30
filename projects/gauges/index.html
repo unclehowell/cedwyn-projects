@@ -39,8 +39,8 @@ nav.crumbs span.here{font-weight:600}
 .arc{transition:stroke-dashoffset .6s ease}
 @media (prefers-reduced-motion:reduce){.arc{transition:none}}
 .tasks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.task{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-.task a{color:var(--ink)}
+.task{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);min-height:44px}
+.task a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
 .chip{flex:none;font-size:.75rem;font-weight:600;border-radius:999px;padding:3px 9px;border:1px solid currentColor}
 .chip.done{color:var(--green)}.chip.in_progress{color:var(--amber)}.chip.open,.chip.standby{color:var(--sub)}
 h3.per{font-size:.95rem;margin:18px 0 8px}
@@ -184,7 +184,7 @@ const { rollTree } = await import(publicBase + 'rollup.mjs');
     ROOT = rolled.root; byId = rolled.byId; parent = rolled.parent;
     const hub = d.sources && d.sources.hubspot;
     const gh = d.sources && d.sources.github;
-    const hubNote = hub ? ' · HubSpot aggregate baseline ' + hub.snapshot_utc.slice(0,10) + ' (' + hub.counts.total.toLocaleString('en-GB') + ' task records)' : '';
+    const hubNote = hub ? ' · HubSpot aggregate baseline ' + String(hub.snapshot_utc || 'date unavailable').slice(0,10) + ' (' + Number(hub.counts && hub.counts.total || 0).toLocaleString('en-GB') + ' task records)' : '';
     const gitNote = gh ? ' · GitHub issue states refreshed ' + new Date(gh.checked_at).toLocaleDateString('en-GB') + ' (' + gh.refreshed + ' refreshed' + (gh.stale ? ', ' + gh.stale + ' cached' : '') + ')' : '';
     $('note').textContent = 'Generated ' + new Date(d.generated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'}) + '. Tasks score 100% when done, 50% in progress and 0% when open or on standby; each parent is the weighted mean of its children.' + hubNote + gitNote;
     render(current(), false);

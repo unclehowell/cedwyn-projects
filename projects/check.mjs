@@ -1,9 +1,13 @@
 // projects.bucklerfamily.estate build check (Cloudflare Pages build command: node projects/check.mjs; output: projects/public)
 import fs from "fs"; import path from "path";
+import { execFileSync } from "node:child_process";
+import { buildProjectGauges } from "./gauges/build.mjs";
 import { applyAll } from "./theme/apply.mjs";
 import { runEstate } from "./estate/build.mjs";
 console.log("theme", JSON.stringify(applyAll())); // themes any page still in the old plain format (idempotent)
 console.log("estate", JSON.stringify(runEstate())); // independence: wiki links -> local pages or plain text; estate nav/footer (idempotent)
+console.log("gauges", JSON.stringify(await buildProjectGauges())); // one generated data file; project structure remains in the work register
+execFileSync(process.execPath, ["--test", "projects/gauges/rollup.test.mjs", "projects/gauges/build.test.mjs"], { stdio: "inherit" });
 
 // ghf-lang (20 Oct 2026) + header standard v2.1.2 (22 Oct 2026; was v2.0.3 on 21 Oct): language dropdown and the synchronous ghf-boot.js loader
 // (bars before the first paint) on every page (idempotent; versioned so phones pick up a new release at once)

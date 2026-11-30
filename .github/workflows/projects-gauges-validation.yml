@@ -1,0 +1,65 @@
+name: Projects gauge validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "projects/gauges/**"
+      - "projects/check.mjs"
+      - ".github/workflows/projects-gauges-validation.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: projects-gauges-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Projects gauges — syntax and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check JavaScript syntax
+        run: |
+          node --check projects/check.mjs
+          node --check projects/gauges/build.mjs
+          node --check projects/gauges/rollup.mjs
+      - name: Check the inline dashboard module
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+
+          class ModuleReader(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.collecting = False
+                  self.parts = []
+                  self.modules = 0
+              def handle_starttag(self, tag, attrs):
+                  if tag == "script" and dict(attrs).get("type") == "module":
+                      self.collecting = True
+                      self.modules += 1
+              def handle_endtag(self, tag):
+                  if tag == "script":
+                      self.collecting = False
+              def handle_data(self, data):
+                  if self.collecting:
+                      self.parts.append(data)
+
+          parser = ModuleReader()
+          parser.feed(Path("projects/gauges/index.html").read_text(encoding="utf-8"))
+          assert parser.modules == 1, f"expected one module script, got {parser.modules}"
+          Path("/tmp/projects-gauges-page.mjs").write_text("".join(parser.parts), encoding="utf-8")
+          PY
+          node --check /tmp/projects-gauges-page.mjs
+      - name: Run roll-up, generator and snapshot tests
+        run: node --test projects/gauges/rollup.test.mjs projects/gauges/build.test.mjs

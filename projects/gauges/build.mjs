@@ -22,7 +22,8 @@ const REPO_ALIASES = Object.freeze({
 const REPORT_INDEX = "https://bucklerfamily.estate/projects/highlight-reports/";
 
 export function statusFromIssue(issue) {
-  if (!issue || issue.state === "closed") return "done";
+  if (!issue) return "open";
+  if (issue.state === "closed") return "done";
   const labels = (issue.labels || []).map(label =>
     String(typeof label === "string" ? label : label?.name || "").trim().toLowerCase()
   );

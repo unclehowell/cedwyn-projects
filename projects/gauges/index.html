@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Programme gauges · Tŷ Mawr programme</title>
+<meta name="description" content="The Tŷ Mawr programme as gauges: projects, sub-projects, milestones, work packages and tasks, each with its share complete, and monthly and quarterly progress.">
+<link rel="canonical" href="https://bucklerfamily.estate/projects/gauges/">
+<script src="/_cedwyn/ghf/ghf-boot.js?v=2.1.26"></script>
+<style>
+:root{--bg:#f7f4ee;--card:#fff;--ink:#1f2328;--sub:#5b6168;--line:#e3ddd2;--track:#e8e3da;--red:#c2410c;--amber:#b7791f;--green:#2f7d4f;--focus:#1d4ed8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15181c;--card:#1e2227;--ink:#eceff2;--sub:#a3abb4;--line:#30363d;--track:#2c3239;--red:#f97316;--amber:#f2b84b;--green:#4fbf7c;--focus:#7aa2ff}}
+:root[data-theme="dark"]{--bg:#15181c;--card:#1e2227;--ink:#eceff2;--sub:#a3abb4;--line:#30363d;--track:#2c3239;--red:#f97316;--amber:#f2b84b;--green:#4fbf7c;--focus:#7aa2ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:960px;margin:0 auto;padding:16px}
+h1{font-size:1.35rem;margin:.2rem 0 .25rem}
+.lede{color:var(--sub);margin:0 0 12px;font-size:.95rem}
+nav.crumbs{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:.9rem;margin:8px 0 12px}
+nav.crumbs button{background:none;border:0;color:var(--focus);padding:6px 2px;min-height:36px;font:inherit;cursor:pointer;text-decoration:underline}
+nav.crumbs span.sep{color:var(--sub)}
+nav.crumbs span.here{font-weight:600}
+.bar{display:flex;gap:8px;align-items:center;margin-bottom:12px}
+.back{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.back[disabled]{opacity:.4;cursor:default}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card h2{font-size:1rem;margin:0 0 2px}
+.card .meta{color:var(--sub);font-size:.85rem;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:640px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.g{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;min-height:44px;text-align:center}
+.g:hover{border-color:var(--sub)}
+.g:focus-visible,.back:focus-visible,nav.crumbs button:focus-visible,.task a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.g svg{width:100%;max-width:132px;height:auto}
+.g .t{font-weight:600;font-size:.9rem;line-height:1.25}
+.g .k{color:var(--sub);font-size:.78rem}
+.lvl{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--sub)}
+.arc{transition:stroke-dashoffset .6s ease}
+@media (prefers-reduced-motion:reduce){.arc{transition:none}}
+.tasks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.task{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.task a{color:var(--ink)}
+.chip{flex:none;font-size:.75rem;font-weight:600;border-radius:999px;padding:3px 9px;border:1px solid currentColor}
+.chip.done{color:var(--green)}.chip.in_progress{color:var(--amber)}.chip.open,.chip.standby{color:var(--sub)}
+h3.per{font-size:.95rem;margin:18px 0 8px}
+.prow{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px}
+.prow .g{flex:0 0 132px}
+.delta{font-size:.78rem;font-weight:600}
+.delta.up{color:var(--green)}.delta.down{color:var(--red)}.delta.flat{color:var(--sub)}
+.note{color:var(--sub);font-size:.8rem;margin-top:14px}
+.err{color:var(--red)}
+</style>
+</head>
+<body>
+<main data-scope="projects online">
+<h1>Programme gauges</h1>
+<p class="lede">Each gauge is the share of its work that is done. Tap one to open what sits under it: projects, then sub-projects, milestones, work packages and tasks.</p>
+<nav class="crumbs" aria-label="Where you are" id="crumbs"></nav>
+<div class="bar"><button class="back" id="back" type="button">‹ Back</button></div>
+<section class="card" id="card" aria-live="polite"><p>Loading…</p></section>
+<h3 class="per" id="qh">Quarterly highlight reports</h3>
+<div class="prow" id="quarters" role="list"></div>
+<h3 class="per" id="mh">Monthly highlight reports</h3>
+<div class="prow" id="months" role="list"></div>
+<p class="note" id="note"></p>
+</main>
+<script>
+(() => {
+  'use strict';
+  const NEXT = {programme: 'Projects', project: 'Sub-projects', subproject: 'Milestones', milestone: 'Work packages', workpackage: 'Tasks'};
+  const ONE = {programme: 'project', project: 'sub-project', subproject: 'milestone', milestone: 'work package', workpackage: 'task'};
+  const count = (n, lvl) => n + ' ' + (n === 1 ? ONE[lvl] : (NEXT[lvl] || 'items').toLowerCase());
+  const LEVEL = {programme: 'Programme', project: 'Project', subproject: 'Sub-project', milestone: 'Milestone', workpackage: 'Work package', task: 'Task'};
+  const STATUS = {done: 'Done', in_progress: 'In progress', open: 'Not started', standby: 'Standby'};
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  let DATA, ROOT, byId = {}, parent = {};
+
+  // Roll-up: a task scores by status; a parent is the weighted mean of its children. Counts are kept as well.
+  function roll(n, sp) {
+    byId[n.id] = n;
+    if (!n.children || !n.children.length) {
+      n.pct = sp[n.status] != null ? sp[n.status] : 0; n.done = n.status === 'done' ? 1 : 0; n.total = 1; return n;
+    }
+    let w = 0, s = 0, d = 0, t = 0;
+    n.children.forEach(c => { parent[c.id] = n.id; roll(c, sp); const cw = c.weight || 1; w += cw; s += c.pct * cw; d += c.done; t += c.total; });
+    n.pct = w ? s / w : 0; n.done = d; n.total = t; return n;
+  }
+  const band = p => p >= 66 ? 'var(--green)' : p >= 33 ? 'var(--amber)' : 'var(--red)';
+  function gaugeSvg(p, label) {
+    // 240-degree arc; the share is always printed, never shown by colour alone.
+    const r = 44, c = 2 * Math.PI * r, arc = c * 240 / 360, v = Math.max(0, Math.min(100, p));
+    const off = arc * (1 - v / 100);
+    return '<svg viewBox="0 0 120 104" role="img" aria-label="' + esc(label) + ': ' + Math.round(v) + '% complete">' +
+      '<g transform="rotate(150 60 60)"><circle cx="60" cy="60" r="' + r + '" fill="none" stroke="var(--track)" stroke-width="11" stroke-linecap="round" stroke-dasharray="' + arc + ' ' + c + '"/>' +
+      '<circle class="arc" cx="60" cy="60" r="' + r + '" fill="none" stroke="' + band(v) + '" stroke-width="11" stroke-linecap="round" stroke-dasharray="' + arc + ' ' + c + '" stroke-dashoffset="' + off + '"/></g>' +
+      '<text x="60" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">' + Math.round(v) + '%</text></svg>';
+  }
+  function pathTo(id) { const p = []; for (let x = id; x; x = parent[x]) p.unshift(x); return p; }
+  function setHash(id) { const h = id === ROOT.id ? '' : '#n=' + encodeURIComponent(id); if (location.hash !== h) history.pushState(null, '', location.pathname + location.search + h); }
+  function current() { const m = /^#n=(.+)$/.exec(location.hash); const id = m && decodeURIComponent(m[1]); return byId[id] ? id : ROOT.id; }
+
+  function render(id, focusFirst) {
+    const n = byId[id];
+    // breadcrumb
+    const path = pathTo(id);
+    $('crumbs').innerHTML = path.map((x, i) => i === path.length - 1
+      ? '<span class="here" aria-current="page">' + esc(byId[x].title) + '</span>'
+      : '<button type="button" data-go="' + esc(x) + '">' + esc(byId[x].title) + '</button><span class="sep">›</span>').join('');
+    $('back').disabled = id === ROOT.id;
+    // card
+    const kids = n.children || [];
+    let h = '<div class="lvl">' + LEVEL[n.level] + '</div><h2>' + esc(n.title) + '</h2>' +
+      '<div class="meta">' + Math.round(n.pct) + '% complete · ' + n.done + ' of ' + n.total + ' task' + (n.total === 1 ? '' : 's') + ' done';
+    if (kids.length) h += ' · ' + count(kids.length, n.level);
+    h += '</div>';
+    if (n.level === 'workpackage') {
+      h += '<ul class="tasks">' + kids.map(t => '<li class="task"><span class="chip ' + esc(t.status) + '">' + (STATUS[t.status] || esc(t.status)) + '</span>' +
+        (t.url ? '<a href="' + esc(t.url) + '">' + esc(t.title) + '</a>' : '<span>' + esc(t.title) + '</span>') + '</li>').join('') + '</ul>';
+    } else {
+      h += '<div class="grid" role="list">' + kids.map(c => '<button class="g" type="button" role="listitem" data-go="' + esc(c.id) + '">' +
+        gaugeSvg(c.pct, c.title) + '<span class="t">' + esc(c.title) + '</span><span class="k">' +
+        (c.children ? count(c.children.length, c.level) : '') + '</span></button>').join('') + '</div>';
+    }
+    $('card').innerHTML = h;
+    renderPeriods(n);
+    document.title = (id === ROOT.id ? 'Programme gauges' : n.title + ' · gauges') + ' · Tŷ Mawr programme';
+    if (focusFirst) { const f = $('card').querySelector('.g, .task a'); if (f) f.focus(); }
+  }
+
+  function periodValue(per, n) {
+    if (per.live) return n.pct;
+    const s = per.snapshot || {}; return s[n.id] != null ? s[n.id] : null;
+  }
+  function renderPeriods(n) {
+    const row = (list, el) => {
+      let prev = null;
+      el.innerHTML = list.map(per => {
+        const v = periodValue(per, n);
+        let d = '';
+        if (v != null && prev != null) { const x = Math.round(v - prev); d = '<span class="delta ' + (x > 0 ? 'up' : x < 0 ? 'down' : 'flat') + '">' + (x > 0 ? '▲ +' : x < 0 ? '▼ ' : '● ') + x + ' pts</span>'; }
+        if (v != null) prev = v;
+        const inner = v == null ? '<span class="k">no snapshot yet</span>' : gaugeSvg(v, n.title + ', ' + per.label);
+        return '<a class="g" role="listitem" href="' + esc(per.report || '#') + '">' + inner + '<span class="t">' + esc(per.label) + (per.live ? ' · now' : '') + '</span>' + d + '</a>';
+      }).join('');
+    };
+    row(DATA.periods.quarterly || [], $('quarters'));
+    row(DATA.periods.monthly || [], $('months'));
+  }
+
+  function go(id, focus) { setHash(id); render(id, focus); }
+  document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { e.preventDefault(); go(b.dataset.go, true); } });
+  $('back').addEventListener('click', () => { const id = current(); if (parent[id]) go(parent[id], true); });
+  addEventListener('popstate', () => render(current(), false));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { const id = current(); if (parent[id]) { e.preventDefault(); go(parent[id], true); } return; }
+    if (!['ArrowRight', 'ArrowLeft', 'ArrowDown', 'ArrowUp'].includes(e.key)) return;
+    const items = [...$('card').querySelectorAll('.g')]; const i = items.indexOf(document.activeElement); if (i < 0) return;
+    e.preventDefault(); const step = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : -1;
+    items[(i + step + items.length) % items.length].focus();
+  });
+
+  fetch('projects-tree.json?h=' + Math.floor(Date.now() / 3.6e6)).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(d => {
+    DATA = d; ROOT = roll(d.tree, d.status_pct || {done: 100, in_progress: 50, open: 0, standby: 0});
+    $('note').textContent = 'Data generated ' + new Date(d.generated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'}) + '. A task counts 100% when done, 50% in progress, 0% not started; each gauge is the average of the gauges under it.';
+    render(current(), false);
+  }).catch(err => { $('card').innerHTML = '<p class="err">The gauges could not load (' + esc(err.message) + '). <button class="back" type="button" onclick="location.reload()">Try again</button></p>'; });
+})();
+</script>
+</body>
+</html>

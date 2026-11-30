@@ -1,0 +1,91 @@
+{
+  "schema": "cedwyn-projects-tree/1.0",
+  "generated": "2026-11-30T05:00:00Z",
+  "source": "Seed built by hand from projects/data/programme.json v2.4.0 (bands, 30 Oct), the PGM milestone table on /projects/ and the GitHub issues linked below with their state on 30 Nov 2026. A generator (bucklerfamily-estate#97 WS4) replaces this file; until then edit only to change a task status.",
+  "status_pct": {"done": 100, "in_progress": 50, "open": 0, "standby": 0},
+  "tree": {"id": "programme", "level": "programme", "title": "Tŷ Mawr programme", "children": [
+    {"id": "A", "level": "project", "title": "Wales research", "children": [
+      {"id": "A-records", "level": "subproject", "title": "Records recovery and preservation", "children": [
+        {"id": "PGM-2", "level": "milestone", "title": "Preserve and recover Welsh material", "children": [
+          {"id": "WP-P2-01", "level": "workpackage", "title": "Inventory and preservation", "children": [
+            {"id": "docs-EV-0629", "level": "task", "title": "Add EV-0629 to the evidence catalogue", "status": "done", "url": "https://bucklerfamily.estate/docs/"},
+            {"id": "gh:bfe#85", "level": "task", "title": "Record the first preservation-request date on every record", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/85"}
+          ]},
+          {"id": "WP-P2-04", "level": "workpackage", "title": "Parcel reconciliation", "children": [
+            {"id": "gh:bfe#8", "level": "task", "title": "Master parcel ownership and occupation chronology", "status": "in_progress", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/8"},
+            {"id": "gh:bfe#87", "level": "task", "title": "Records to test title-theory H1", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/87"}
+          ]}
+        ]}
+      ]},
+      {"id": "A1", "level": "subproject", "title": "Case reopening gate (standby)", "children": [
+        {"id": "PGM-5", "level": "milestone", "title": "Conditional legal activation", "children": [
+          {"id": "WP-P4-GATE", "level": "workpackage", "title": "Gate test", "children": [
+            {"id": "gate", "level": "task", "title": "Every limb of the legal test met (standby)", "status": "standby"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"id": "B", "level": "project", "title": "Online legacy family estate", "children": [
+      {"id": "B-sales", "level": "subproject", "title": "E-books and shop", "children": [
+        {"id": "B-M1", "level": "milestone", "title": "First paid sales", "children": [
+          {"id": "WP-B-ebooks", "level": "workpackage", "title": "E-book shelf converts", "children": [
+            {"id": "gh:ebooks#12", "level": "task", "title": "Buy button on the first phone screen", "status": "done", "url": "https://github.com/unclehowell/cedwyn-ebooks/pull/12"},
+            {"id": "gh:ebooks#15", "level": "task", "title": "Bundle page count 2,799", "status": "in_progress", "url": "https://github.com/unclehowell/cedwyn-ebooks/issues/15"}
+          ]}
+        ]}
+      ]},
+      {"id": "B-site", "level": "subproject", "title": "Site works on a phone", "children": [
+        {"id": "B-M2", "level": "milestone", "title": "Every webapp starts and reads at a human pace", "children": [
+          {"id": "WP-B-build", "level": "workpackage", "title": "Build and publishing", "children": [
+            {"id": "gh:bfe#20", "level": "task", "title": "Site branch publishing again", "status": "done", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/20"},
+            {"id": "gh:bfe#97-WS1", "level": "task", "title": "3D engine same-origin (build fix)", "status": "in_progress", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/97"},
+            {"id": "gh:bfe#92", "level": "task", "title": "Bot commit label", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/92"},
+            {"id": "gh:bfe#95", "level": "task", "title": "CMS five-minute Worker Cron", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/95"}
+          ]},
+          {"id": "WP-B-projects", "level": "workpackage", "title": "Projects shown as gauges", "children": [
+            {"id": "gh:bfe#97-WS4", "level": "task", "title": "Drill-down gauges", "status": "in_progress", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/97"},
+            {"id": "gh:bfe#97-WS10", "level": "task", "title": "Projects page hygiene", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/97"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"id": "C", "level": "project", "title": "Argentina: Great House II", "children": [
+      {"id": "C-concept", "level": "subproject", "title": "Concept and 3D model", "children": [
+        {"id": "PGM-3C", "level": "milestone", "title": "Concepts and demonstrators", "children": [
+          {"id": "WP-P1-02", "level": "workpackage", "title": "Design", "children": [
+            {"id": "a3d-model", "level": "task", "title": "House model from survey and album", "status": "done", "url": "https://bucklerfamily.estate/argentina-3d/"},
+            {"id": "gh:a3d#8", "level": "task", "title": "3D view starts reliably", "status": "in_progress", "url": "https://github.com/unclehowell/cedwyn-argentina-3d/pull/8"}
+          ]},
+          {"id": "WP-P1-03", "level": "workpackage", "title": "Feasibility", "children": [
+            {"id": "c-site", "level": "task", "title": "Site options and costs", "status": "open"}
+          ]}
+        ]}
+      ]}
+    ]},
+    {"id": "D", "level": "project", "title": "Wales: guided virtual and AR tour", "children": [
+      {"id": "D-3d", "level": "subproject", "title": "3D Wales world", "children": [
+        {"id": "PGM-3D", "level": "milestone", "title": "Concepts and demonstrators", "children": [
+          {"id": "WP-P3-03", "level": "workpackage", "title": "Prototype", "children": [
+            {"id": "gh:w3d#18", "level": "task", "title": "3D engine starts", "status": "in_progress", "url": "https://github.com/unclehowell/cedwyn-wales-3d/pull/18"},
+            {"id": "gh:bfe#97-WS3", "level": "task", "title": "Narrator reads each year in full", "status": "in_progress", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/97"},
+            {"id": "gh:bfe#97-WS5", "level": "task", "title": "Tŷ Mawr on plot 209", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/97"},
+            {"id": "gh:bfe#97-WS7", "level": "task", "title": "Eras c.1900 and 1974", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/97"}
+          ]},
+          {"id": "WP-P3-02", "level": "workpackage", "title": "Tour stops in 3D", "children": [
+            {"id": "gh:bfe#97-WS6", "level": "task", "title": "Stops as camera moves", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/97"},
+            {"id": "gh:bfe#97-WS8", "level": "task", "title": "Remaining parcels placed", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/97"},
+            {"id": "gh:bfe#97-WS9", "level": "task", "title": "Interior from Brynwell", "status": "open", "url": "https://github.com/unclehowell/bucklerfamily-estate/issues/97"}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]},
+  "periods": {
+    "_note": "Snapshot = % complete of a node at the end of the period. October holds the published 30 Oct bands (A 33, B 33, C 0, D 0); later periods are written by the generator on the last day of each month. The current period is always computed live from the tree.",
+    "quarterly": [{"id": "2026-Q4", "label": "Q4 2026", "report": "https://bucklerfamily.estate/projects/highlight-reports/", "live": true}],
+    "monthly": [
+      {"id": "2026-10", "label": "Oct 2026", "report": "https://bucklerfamily.estate/projects/highlight-reports/", "snapshot": {"programme": 16.5, "A": 33, "B": 33, "C": 0, "D": 0}},
+      {"id": "2026-11", "label": "Nov 2026", "report": "https://bucklerfamily.estate/projects/programme-highlight-report/", "live": true}
+    ]
+  }
+}

@@ -55,7 +55,7 @@ export function rollTree(root, statusPct = DEFAULT_STATUS_PCT) {
 }
 
 export function snapshotPercent(root) {
-  const values = Object.create(null);
+  const values = {};
   function visit(node) {
     values[node.id] = Number((Number(node.pct) || 0).toFixed(2));
     for (const child of (node.children || [])) visit(child);

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Programme gauges · Tŷ Mawr programme</title>
 <meta name="description" content="The Tŷ Mawr programme as gauges: projects, sub-projects, milestones, work packages and tasks, each with its share complete, and monthly and quarterly progress.">
-<link rel="canonical" href="https://bucklerfamily.estate/projects/gauges/">
+<link rel="canonical" href="https://bucklerfamily.estate/projects/">
 <script src="/_cedwyn/ghf/ghf-boot.js?v=2.1.26"></script>
 <style>
 :root{--bg:#f7f4ee;--card:#fff;--ink:#1f2328;--sub:#5b6168;--line:#e3ddd2;--track:#e8e3da;--red:#c2410c;--amber:#b7791f;--green:#2f7d4f;--focus:#1d4ed8}
@@ -65,7 +65,10 @@ h3.per{font-size:.95rem;margin:18px 0 8px}
 <div class="prow" id="months" role="list"></div>
 <p class="note" id="note"></p>
 </main>
-<script>
+<script type="module">
+const isApexProjectsRoute = /^\/(?:projects|online\/projects)(?:\/|$)/.test(location.pathname);
+const publicBase = isApexProjectsRoute ? '/projects/' : '/';
+const { rollTree } = await import(publicBase + 'rollup.mjs');
 (() => {
   'use strict';
   const NEXT = {programme: 'Projects', project: 'Sub-projects', subproject: 'Milestones', milestone: 'Work packages', workpackage: 'Tasks'};
@@ -77,16 +80,6 @@ h3.per{font-size:.95rem;margin:18px 0 8px}
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   let DATA, ROOT, byId = {}, parent = {};
 
-  // Roll-up: a task scores by status; a parent is the weighted mean of its children. Counts are kept as well.
-  function roll(n, sp) {
-    byId[n.id] = n;
-    if (!n.children || !n.children.length) {
-      n.pct = sp[n.status] != null ? sp[n.status] : 0; n.done = n.status === 'done' ? 1 : 0; n.total = 1; return n;
-    }
-    let w = 0, s = 0, d = 0, t = 0;
-    n.children.forEach(c => { parent[c.id] = n.id; roll(c, sp); const cw = c.weight || 1; w += cw; s += c.pct * cw; d += c.done; t += c.total; });
-    n.pct = w ? s / w : 0; n.done = d; n.total = t; return n;
-  }
   const band = p => p >= 66 ? 'var(--green)' : p >= 33 ? 'var(--amber)' : 'var(--red)';
   function gaugeSvg(p, label) {
     // 240-degree arc; the share is always printed, never shown by colour alone.
@@ -98,8 +91,31 @@ h3.per{font-size:.95rem;margin:18px 0 8px}
       '<text x="60" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">' + Math.round(v) + '%</text></svg>';
   }
   function pathTo(id) { const p = []; for (let x = id; x; x = parent[x]) p.unshift(x); return p; }
-  function setHash(id) { const h = id === ROOT.id ? '' : '#n=' + encodeURIComponent(id); if (location.hash !== h) history.pushState(null, '', location.pathname + location.search + h); }
-  function current() { const m = /^#n=(.+)$/.exec(location.hash); const id = m && decodeURIComponent(m[1]); return byId[id] ? id : ROOT.id; }
+  const HASH_LEVEL = {project:'p', subproject:'s', milestone:'m', workpackage:'wp', task:'t'};
+  const LEVEL_HASH = {p:'project', s:'subproject', m:'milestone', wp:'workpackage', t:'task'};
+  function setHash(id) {
+    const parts = pathTo(id).map(x => byId[x]).filter(n => HASH_LEVEL[n.level])
+      .map(n => HASH_LEVEL[n.level] + '=' + encodeURIComponent(n.id));
+    const h = parts.length ? '#' + parts.join('/') : '';
+    if (location.hash !== h) history.pushState(null, '', location.pathname + location.search + h);
+  }
+  function descendsFrom(nodeId, ancestorId) {
+    for (let x = parent[nodeId]; x; x = parent[x]) if (x === ancestorId) return true;
+    return false;
+  }
+  function current() {
+    if (!location.hash || location.hash === '#') return ROOT.id;
+    let id = ROOT.id;
+    for (const part of location.hash.slice(1).split('/')) {
+      const m = /^(p|s|m|wp|t)=([^/]+)$/.exec(part);
+      if (!m) return ROOT.id;
+      let next; try { next = decodeURIComponent(m[2]); } catch { return ROOT.id; }
+      const node = byId[next];
+      if (!node || node.level !== LEVEL_HASH[m[1]] || !descendsFrom(next, id)) return ROOT.id;
+      id = next;
+    }
+    return id;
+  }
 
   function render(id, focusFirst) {
     const n = byId[id];
@@ -153,6 +169,7 @@ h3.per{font-size:.95rem;margin:18px 0 8px}
   document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { e.preventDefault(); go(b.dataset.go, true); } });
   $('back').addEventListener('click', () => { const id = current(); if (parent[id]) go(parent[id], true); });
   addEventListener('popstate', () => render(current(), false));
+  addEventListener('hashchange', () => render(current(), false));
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') { const id = current(); if (parent[id]) { e.preventDefault(); go(parent[id], true); } return; }
     if (!['ArrowRight', 'ArrowLeft', 'ArrowDown', 'ArrowUp'].includes(e.key)) return;
@@ -161,9 +178,15 @@ h3.per{font-size:.95rem;margin:18px 0 8px}
     items[(i + step + items.length) % items.length].focus();
   });
 
-  fetch('projects-tree.json?h=' + Math.floor(Date.now() / 3.6e6)).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(d => {
-    DATA = d; ROOT = roll(d.tree, d.status_pct || {done: 100, in_progress: 50, open: 0, standby: 0});
-    $('note').textContent = 'Data generated ' + new Date(d.generated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'}) + '. A task counts 100% when done, 50% in progress, 0% not started; each gauge is the average of the gauges under it.';
+  fetch(publicBase + 'data/projects-tree.json?h=' + Math.floor(Date.now() / 3.6e6)).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(d => {
+    DATA = d;
+    const rolled = rollTree(d.tree, d.status_pct || {done: 100, in_progress: 50, open: 0, standby: 0});
+    ROOT = rolled.root; byId = rolled.byId; parent = rolled.parent;
+    const hub = d.sources && d.sources.hubspot;
+    const gh = d.sources && d.sources.github;
+    const hubNote = hub ? ' · HubSpot aggregate baseline ' + hub.snapshot_utc.slice(0,10) + ' (' + hub.counts.total.toLocaleString('en-GB') + ' task records)' : '';
+    const gitNote = gh ? ' · GitHub issue states refreshed ' + new Date(gh.checked_at).toLocaleDateString('en-GB') + ' (' + gh.refreshed + ' refreshed' + (gh.stale ? ', ' + gh.stale + ' cached' : '') + ')' : '';
+    $('note').textContent = 'Generated ' + new Date(d.generated).toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'}) + '. Tasks score 100% when done, 50% in progress and 0% when open or on standby; each parent is the weighted mean of its children.' + hubNote + gitNote;
     render(current(), false);
   }).catch(err => { $('card').innerHTML = '<p class="err">The gauges could not load (' + esc(err.message) + '). <button class="back" type="button" onclick="location.reload()">Try again</button></p>'; });
 })();

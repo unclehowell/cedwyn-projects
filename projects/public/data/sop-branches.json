@@ -108,7 +108,7 @@
       "label": "Potential attributable State-act indicator",
       "lane": "sop",
       "owner": "Project Manager",
-      "text": "Potential indicator only: identify the UK public authority/official, exact act or omission, date, public power/duty, evidence of knowledge or participation, attribution to the State, affected applicant's victim status, Convention right, causation and remedy. Private-party conduct alone is not State involvement.",
+      "text": "Potential indicator only: identify the UK public authority/official, exact act or omission, date, public power/duty, evidence of knowledge or participation, attribution to the State, affected applicant's victim status, Convention right, causation and remedy. Private-party conduct alone is not State involvement. The HRA route is generally limited to acts on/after 2 October 2000; UK individual-petition jurisdiction began 14 January 1966, so the 1955 taking is not itself a standalone Strasbourg event.",
       "deadline": {
         "anchor": "T0",
         "days": 0,
@@ -673,7 +673,7 @@
       "label": "H. Human Rights Act 1998",
       "lane": "route-h",
       "owner": "Counsel",
-      "text": "Public authority act incompatible with a Convention right (HRA s.6); victim status (s.7); causation and remedy. Section 7(5) normally requires proceedings within one year of the act, but the court may allow longer where equitable. Damages under s.8 only where necessary for just satisfaction.",
+      "text": "Public authority act incompatible with a Convention right (HRA s.6); victim status (s.7); causation and remedy. The substantive provisions commenced on 2 October 2000 and are generally not retrospective for earlier acts (s.22(4)). Section 7(5) normally requires proceedings within one year of the act, but the court may allow longer where equitable.",
       "deadline": {
         "anchor": "act",
         "days": 365,
@@ -692,7 +692,7 @@
       "label": "Potential manifest-error indicator: 1989 Commission decision",
       "lane": "sop",
       "owner": "Project Manager",
-      "text": "Potential indicator only: identify the precise factual or admissibility error in the 14 April 1989 Commission inadmissibility decision, why it is manifest on the material then before the Commission, and why it could engage the ECtHR's very exceptional inherent reopening power. New evidence or disagreement with the merits alone is insufficient.",
+      "text": "Potential indicator only: identify the precise factual or admissibility error in the 14 April 1989 Commission inadmissibility decision, why it is manifest on the material then before the Commission, and why it could engage the ECtHR's very exceptional inherent reopening power. New evidence or disagreement with the merits alone is insufficient. UK individual-petition jurisdiction began 14 January 1966; a 1955 event cannot itself be the standalone act in an individual application.",
       "deadline": {
         "anchor": "T0",
         "days": 0,

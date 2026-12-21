@@ -16,7 +16,8 @@
     "decision": "date of that court or body decision",
     "final_domestic_decision": "date of the last domestic decision",
     "offence": "date of the offence",
-    "knowledge": "date the decisive fact became known"
+    "knowledge": "date the decisive fact became known",
+    "act": "date of the public authority act or omission"
   },
   "kinds": {
     "start": "trigger confirmed",
@@ -501,18 +502,18 @@
     },
     {
       "id": "RC2",
-      "kind": "deadend",
+      "kind": "route",
       "phase": 6,
-      "label": "C2. Restore Application 14464/88",
+      "label": "C2. Exceptional reopening of 14464/88",
       "lane": "route-c",
       "owner": "Counsel",
-      "text": "No route: 14464/88 was declared inadmissible on 14 April 1989; restoration under Art 37(2) and Rule 43(5) covers only struck-out applications.",
+      "text": "No Rule 80 revision of an inadmissibility decision. The ECtHR has an inherent power to reopen only in very exceptional circumstances, such as a manifest error of fact or in the assessment of admissibility requirements. Not an appeal and not a route merely because new evidence has emerged.",
       "deadline": {
         "anchor": "T0",
         "days": null,
-        "rule": "closed",
+        "rule": "No ordinary Rule 80 deadline; act immediately if counsel identifies a qualifying manifest error",
         "kind": "legal",
-        "source": "https://www.echr.coe.int/documents/d/echr/rules_court_eng"
+        "source": "https://www.echr.coe.int/documents/d/echr/library-2024-roc-eng"
       },
       "status": "standby",
       "link": "https://projects.bucklerfamily.estate/sop-trigger-event/#rc2"
@@ -521,7 +522,7 @@
       "id": "RC3",
       "kind": "deadend",
       "phase": 6,
-      "label": "C3. Rule 80 revision",
+      "label": "C3. Rule 80 revision — future ECtHR judgments only",
       "lane": "route-c",
       "owner": "Counsel",
       "text": "Revision is for a judgment of the Court, within six months of learning a decisive new fact. 14464/88 ended with a Commission decision, not a Court judgment, so Rule 80 does not reach it. It applies to any future Strasbourg judgment.",
@@ -557,14 +558,14 @@
       "id": "RD",
       "kind": "route",
       "phase": 6,
-      "label": "D. Limitation Act s.32: claims from discovery",
+      "label": "D. Limitation and land/title analysis",
       "lane": "route-d",
       "owner": "Counsel",
-      "text": "Where the action is based on the defendant’s fraud, or a relevant fact was deliberately concealed, the limitation period starts at discovery (or when it could with reasonable diligence have been discovered). Then 6 years for tort or contract (s.2, s.5) and 12 years for recovery of land (s.15).",
+      "text": "LA 1980 s.32(1) may postpone limitation for fraud, deliberate concealment of a relevant fact or mistake until discovery/reasonable discoverability, subject to s.32(3)–(4) innocent-purchaser protection. For land, separately analyse ss.15 and 17 and LRA 2002 Schs.4, 6 and 8. No universal 12-year period from discovery.",
       "deadline": {
         "anchor": "T0",
-        "days": 2191,
-        "rule": "6 years from discovery (tort/contract); 12 years (land)",
+        "days": null,
+        "rule": "No single clock; analyse accrual, parcel, title status, possession, claimant/successor and purchaser status",
         "kind": "legal",
         "source": "https://www.legislation.gov.uk/ukpga/1980/58/section/32"
       },
@@ -579,7 +580,7 @@
       "label": "Innocent purchaser bar",
       "lane": "route-d",
       "owner": "Counsel",
-      "text": "s.32(3)–(4): no recovery of the property from a purchaser for value since the event who was not a party and had no reason to know. Money claims against those responsible remain.",
+      "text": "LA 1980 s.32(3)–(4) protects a qualifying innocent purchaser for value in specified circumstances. Check the statutory elements, date of purchase, knowledge and chain of title; do not assume the defence applies to every later owner.",
       "deadline": {
         "anchor": "T0",
         "days": null,
@@ -594,10 +595,10 @@
       "id": "RE",
       "kind": "route",
       "phase": 6,
-      "label": "E. Criminal report",
+      "label": "E. Criminal report / review",
       "lane": "route-e",
       "owner": "Executive",
-      "text": "South Wales Police or Action Fraud; the CPS decides charges on a police file; private prosecution is preserved by Prosecution of Offences Act 1985 s.6.",
+      "text": "South Wales Police and Report Fraud (the national reporting service replacing Action Fraud in December 2025); preserve report, evidence, outcome and review rights. CPS charging decisions generally follow investigator referral; private prosecution is a separate, legally complex route under Prosecution of Offences Act 1985 s.6.",
       "deadline": {
         "anchor": "offence",
         "days": null,
@@ -664,6 +665,25 @@
       "decider": "Public Services Ombudsman for Wales",
       "status": "standby",
       "link": "https://projects.bucklerfamily.estate/sop-trigger-event/#rg"
+    },
+    {
+      "id": "RH",
+      "kind": "route",
+      "phase": 6,
+      "label": "H. Human Rights Act 1998",
+      "lane": "route-h",
+      "owner": "Counsel",
+      "text": "Public authority act incompatible with a Convention right (HRA s.6); victim status (s.7); causation and remedy. Section 7(5) normally requires proceedings within one year of the act, but the court may allow longer where equitable. Damages under s.8 only where necessary for just satisfaction.",
+      "deadline": {
+        "anchor": "act",
+        "days": 365,
+        "rule": "Normally 1 year from the act; court may allow longer where equitable",
+        "kind": "legal",
+        "source": "https://www.legislation.gov.uk/ukpga/1998/42/section/7"
+      },
+      "decider": "Appropriate domestic court or tribunal",
+      "status": "standby",
+      "link": "https://projects.bucklerfamily.estate/sop-trigger-event/#rh"
     }
   ],
   "edges": [
@@ -846,6 +866,11 @@
       "from": "RE",
       "to": "RE-NO",
       "label": "no further action"
+    },
+    {
+      "from": "G3",
+      "to": "RH",
+      "label": "HRA"
     }
   ]
 }

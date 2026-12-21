@@ -47,8 +47,8 @@
   var now=new Date;var rows='';j.nodes.forEach(function(n){var d=n.deadline||{};if(d.anchor==='T0'&&typeof d.days==='number'&&d.days>0){var due=add(t.t0,d.days);var left=Math.ceil((due-now)/864e5);rows+='<tr><td data-l="Step">'+n.label+'</td><td data-l="Due">'+fmt(due)+'</td><td data-l="Days left">'+(left<0?'passed':left)+'</td></tr>'}});
   if(t.final_domestic_decision){var due=new Date(t.final_domestic_decision+'T00:00:00Z');due.setUTCMonth(due.getUTCMonth()+4);var left=Math.ceil((due-now)/864e5);rows+='<tr><td data-l="Step">Strasbourg application (4 months)</td><td data-l="Due">'+fmt(due)+'</td><td data-l="Days left">'+(left<0?'passed':left)+'</td></tr>'}
   s.innerHTML=(t.confirmed?'<b>Evidence trigger verified.</b> ':'<b>Evidence received; verification pending.</b> ')+'T0 (first discovery): '+fmt(new Date(t.t0+'T00:00:00Z'))+'.<table class="t"><thead><tr><th>Step</th><th>Due</th><th>Days left</th></tr></thead><tbody>'+rows+'</tbody></table>';
- }).catch(function{});
-});
+ }).catch(function(){});
+})();
 </script>
 </body>
 </html>

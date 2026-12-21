@@ -504,14 +504,14 @@
       "id": "RC2",
       "kind": "route",
       "phase": 6,
-      "label": "C2. Exceptional reopening of 14464/88",
+      "label": "C2. Jurisdictional viability check: 1989 Commission decision",
       "lane": "route-c",
       "owner": "Counsel",
-      "text": "No Rule 80 revision of an inadmissibility decision. The ECtHR has an inherent power to reopen only in very exceptional circumstances, such as a manifest error of fact or in the assessment of admissibility requirements. Not an appeal and not a route merely because new evidence has emerged.",
+      "text": "No Rule 80 revision of an inadmissibility decision; Article 37(2) / Rule 43 restoration concerns struck-out cases. The ECtHR's inherent power is described for its own inadmissibility decisions; whether it reaches a final pre-Protocol 11 Commission decision such as 14464/88 is not established. Counsel must identify a jurisdictional basis before any request.",
       "deadline": {
         "anchor": "T0",
         "days": null,
-        "rule": "No ordinary Rule 80 deadline; act immediately if counsel identifies a qualifying manifest error",
+        "rule": "No ordinary route identified; obtain specialist advice before any request; do not assume inherent power applies to a Commission decision",
         "kind": "legal",
         "source": "https://www.echr.coe.int/documents/d/echr/library-2024-roc-eng"
       },
@@ -692,7 +692,7 @@
       "label": "Potential manifest-error indicator: 1989 Commission decision",
       "lane": "sop",
       "owner": "Project Manager",
-      "text": "Potential indicator only: identify the precise factual or admissibility error in the 14 April 1989 Commission inadmissibility decision, why it is manifest on the material then before the Commission, and why it could engage the ECtHR's very exceptional inherent reopening power. New evidence or disagreement with the merits alone is insufficient. UK individual-petition jurisdiction began 14 January 1966; a 1955 event cannot itself be the standalone act in an individual application.",
+      "text": "Potential indicator only: identify the precise factual or admissibility error in the 14 April 1989 Commission inadmissibility decision and why it was manifest on the material then before the Commission. Rule 80 does not apply; Article 37(2) is not a fit. The ECtHR's inherent power is described for its own inadmissibility decisions; application to this pre-Protocol 11 Commission decision is unconfirmed and requires a jurisdictional opinion.",
       "deadline": {
         "anchor": "T0",
         "days": 0,

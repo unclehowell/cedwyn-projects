@@ -51,10 +51,10 @@
       "id": "T0",
       "kind": "start",
       "phase": 0,
-      "label": "Trigger confirmed",
+      "label": "Potentially material evidence first seen",
       "lane": "sop",
       "owner": "Project Manager",
-      "text": "A record shows dishonesty in the 1986–87 evidence, concealment of a record, or government involvement. The date it is first seen is the discovery date (T0). Every clock below counts from T0 or from a later court decision.",
+      "text": "A potentially material source or fact is first seen. Record the earliest defensible discovery date immediately as T0, even if authenticity or legal significance remains unverified. Gate 1 never postpones limitation or filing clocks.",
       "deadline": {
         "anchor": "T0",
         "days": 0,
@@ -69,10 +69,10 @@
       "id": "TT-DIS",
       "kind": "trigger",
       "phase": 0,
-      "label": "Dishonest evidence in 1986–87",
+      "label": "Potential dishonesty indicator in 1986–87",
       "lane": "sop",
       "owner": "Project Manager",
-      "text": "Evidence given, a statement made or a matter concealed in BP Properties Ltd v Buckler was knowingly untrue.",
+      "text": "Potential indicator only: identify the exact statement, evidence or concealment; independently verify the source; evidence knowledge and conscious dishonesty; link it to evidence relied on by the court; and show why it could be an operative cause. An error or inconsistency alone is insufficient.",
       "deadline": {
         "anchor": "T0",
         "days": 0,
@@ -87,10 +87,10 @@
       "id": "TT-CON",
       "kind": "trigger",
       "phase": 0,
-      "label": "Concealed record",
+      "label": "Potential deliberate-concealment indicator",
       "lane": "sop",
       "owner": "Project Manager",
-      "text": "A record relevant to the title or the trial was held back, destroyed or altered.",
+      "text": "Potential indicator only: identify the specific record/fact, its existence and custodian, who knew of it and when, the deliberate act/omission, any legal duty to disclose where required, relevance to the right of action or judgment, and the discovery/ reasonable-discoverability chronology. A missing record alone is insufficient.",
       "deadline": {
         "anchor": "T0",
         "days": 0,
@@ -105,10 +105,10 @@
       "id": "TT-GOV",
       "kind": "trigger",
       "phase": 0,
-      "label": "Government involvement",
+      "label": "Potential attributable State-act indicator",
       "lane": "sop",
       "owner": "Project Manager",
-      "text": "A public body or official acted in the dispossession, the registration or the handling of the site.",
+      "text": "Potential indicator only: identify the UK public authority/official, exact act or omission, date, public power/duty, evidence of knowledge or participation, attribution to the State, affected applicant's victim status, Convention right, causation and remedy. Private-party conduct alone is not State involvement.",
       "deadline": {
         "anchor": "T0",
         "days": 0,
@@ -598,11 +598,11 @@
       "label": "E. Criminal report / review",
       "lane": "route-e",
       "owner": "Executive",
-      "text": "South Wales Police and Report Fraud (the national reporting service replacing Action Fraud in December 2025); preserve report, evidence, outcome and review rights. CPS charging decisions generally follow investigator referral; private prosecution is a separate, legally complex route under Prosecution of Offences Act 1985 s.6.",
+      "text": "South Wales Police and Report Fraud (the national reporting service replacing Action Fraud in December 2025); preserve report, evidence, outcome and review rights. Check the offence-specific charging limitation. CPS charging decisions generally follow investigator referral; private prosecution under Prosecution of Offences Act 1985 s.6 is a separate, legally complex route.",
       "deadline": {
         "anchor": "offence",
         "days": null,
-        "rule": "indictable offences: no time limit; summary-only: 6 months from the offence (MCA 1980 s.127)",
+        "rule": "No general limitation for indictable offences; check offence-specific provisions. Summary-only offences are ordinarily subject to MCA 1980 s.127 unless a different statutory period applies.",
         "kind": "legal",
         "source": "https://www.legislation.gov.uk/ukpga/1980/43/section/127"
       },
@@ -684,9 +684,78 @@
       "decider": "Appropriate domestic court or tribunal",
       "status": "standby",
       "link": "https://projects.bucklerfamily.estate/sop-trigger-event/#rh"
+    },
+    {
+      "id": "TT-ECHR-OLD",
+      "kind": "trigger",
+      "phase": 0,
+      "label": "Potential manifest-error indicator: 1989 Commission decision",
+      "lane": "sop",
+      "owner": "Project Manager",
+      "text": "Potential indicator only: identify the precise factual or admissibility error in the 14 April 1989 Commission inadmissibility decision, why it is manifest on the material then before the Commission, and why it could engage the ECtHR's very exceptional inherent reopening power. New evidence or disagreement with the merits alone is insufficient.",
+      "deadline": {
+        "anchor": "T0",
+        "days": 0,
+        "rule": "same day: record first-seen date and preserve the source",
+        "kind": "target",
+        "source": null
+      },
+      "status": "standby",
+      "link": "https://projects.bucklerfamily.estate/sop-trigger-event/#rc2"
+    },
+    {
+      "id": "TT-LAND",
+      "kind": "trigger",
+      "phase": 0,
+      "label": "New parcel/title/possession evidence",
+      "lane": "sop",
+      "owner": "Project Manager",
+      "text": "Potential indicator only: authenticated primary evidence relevant to a specific parcel (A1, A2, B or C), chain of title, conveyance, order, registration, possession, boundary or successor standing. Run title and limitation analysis independently of the 1987 judgment challenge.",
+      "deadline": {
+        "anchor": "T0",
+        "days": 0,
+        "rule": "same day: record first-seen date and preserve the source",
+        "kind": "target",
+        "source": null
+      },
+      "status": "standby",
+      "link": "https://projects.bucklerfamily.estate/sop-trigger-event/#rd"
+    },
+    {
+      "id": "TT-CRIME",
+      "kind": "trigger",
+      "phase": 0,
+      "label": "Potential statutory-offence indicator",
+      "lane": "sop",
+      "owner": "Project Manager",
+      "text": "Potential indicator only: map each act to every element of a specific offence (e.g. Fraud Act 2006 ss.2–4, Perjury Act 1911 s.1, Forgery and Counterfeiting Act 1981 ss.1–4, DPA 2018 s.173, FOIA s.77 or EIR reg.19). Preserve the original and report facts, not conclusions.",
+      "deadline": {
+        "anchor": "T0",
+        "days": 0,
+        "rule": "same day: record first-seen date and preserve the source",
+        "kind": "target",
+        "source": null
+      },
+      "status": "standby",
+      "link": "https://projects.bucklerfamily.estate/sop-trigger-event/#re"
     }
   ],
   "edges": [
+    {
+      "from": "TT-CRIME",
+      "to": "T0",
+      "label": "trigger"
+    },
+    {
+      "from": "TT-LAND",
+      "to": "T0",
+      "label": "trigger"
+    },
+    {
+      "from": "TT-ECHR-OLD",
+      "to": "T0",
+      "label": "trigger"
+    },
     {
       "from": "TT-DIS",
       "to": "T0",

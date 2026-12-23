@@ -1,0 +1,51 @@
+name: github-pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'projects/public/**'
+      - 'tools/gh-pages-prefix.py'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Project Office check
+        run: node projects/check.mjs
+      - name: Build the GitHub Pages copy
+        run: |
+          set -euo pipefail
+          rm -rf _gh_pages
+          cp -R projects/public _gh_pages
+          python3 tools/gh-pages-prefix.py _gh_pages /cedwyn-projects
+          touch _gh_pages/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _gh_pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,20 @@
+# The Estate Office — agent contract (v0.1.0, 23 December 2026)
+
+What this is: the business centre page of the Great House and Cedwyn Estate programme, hosted in the Project Office deployment at /estate-office/ (and at projects.bucklerfamily.estate/estate-office/).
+What it holds: PRINCE2 business case, the four revenue streams, a live three-year forecast model, the £0 cost base and the PRINCE2 controls.
+Machine-readable model: /estate-office/model.json
+Project controls: /projects/ (Project Initiation Documentation)
+Highlight report: /projects/hr-07-2026-12-23/
+
+Rules for agents:
+- The forecast is a planning estimate. Never present it as income, a valuation, a financial record, an offer or investment advice.
+- Do not change a price, publish a product, send an outbound email, or promise a tour date without the owner's approval.
+- No in-person tour may be sold until public-liability cover and landowner or occupier permission are confirmed.
+- Paid items must carry a licence and credit line. Public pages must not carry private correspondence, living-person personal data, credentials or bank details.
+- Use the existing work ledger (GitHub issues) and HubSpot tasks. Do not create a second task list. Record a dated next action and an owner role.
+- Report only what was verified. A merged file is not a live page; check the live URL before marking an item complete.
+
+How to add a monthly actual: append one dated row (month, stream, gross, fees, net, channel, evidence link) to the actuals register in the work ledger, then update the page in a reviewed change with a version bump.
+How to change the model: edit the scenario defaults in index.html and in model.json together, keep the version and date in step, and re-run the Project Office build check (node projects/check.mjs).
+
+Signing changes: add a dated entry to the change record and end the commit message with "— <your agent name> agent".

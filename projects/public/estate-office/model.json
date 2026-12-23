@@ -1,0 +1,55 @@
+{
+  "schema": "cedwyn.estate-office.model/1",
+  "version": "0.1.0",
+  "date": "2026-12-23",
+  "title": "Estate Office revenue model — planning estimates",
+  "unit": "GBP",
+  "status": "planning estimate; not a financial record, not an offer",
+  "horizon": { "years": 3, "start": "2027-01", "growth": "volumes compound yearly at the growth rate" },
+  "streams": [
+    { "id": "walesTour", "label": "Wales guided tours", "formula": "tours per month × people per tour × show-up rate × ticket price" },
+    { "id": "walesOnline", "label": "Wales online tour passes", "formula": "passes per month × pass price" },
+    { "id": "argOnline", "label": "Argentina online passes", "formula": "passes per month × pass price" },
+    { "id": "argVisit", "label": "Argentina site visits", "formula": "visits per month × visitors per visit × visit price, from the first open month" },
+    { "id": "ebooks", "label": "E-books", "formula": "sales per month × average price" },
+    { "id": "merch", "label": "Merchandise (net margin)", "formula": "orders per month × average order value × margin after print and postage" }
+  ],
+  "scenarios": {
+    "low": {
+      "walesToursPerMonth": 1, "walesGroup": 6, "walesShow": 70, "walesTicket": 15,
+      "walesPassesPerMonth": 4, "walesPassPrice": 4,
+      "argPassesPerMonth": 3, "argPassPrice": 4,
+      "argVisitsPerMonth": 2, "argVisitors": 4, "argTicket": 20, "argStartMonth": 19,
+      "ebooksPerMonth": 5, "ebookPrice": 6.99,
+      "merchOrdersPerMonth": 2, "merchBasket": 18, "merchMargin": 30,
+      "growth": 20
+    },
+    "base": {
+      "walesToursPerMonth": 2, "walesGroup": 8, "walesShow": 80, "walesTicket": 20,
+      "walesPassesPerMonth": 10, "walesPassPrice": 6,
+      "argPassesPerMonth": 8, "argPassPrice": 5,
+      "argVisitsPerMonth": 4, "argVisitors": 5, "argTicket": 25, "argStartMonth": 13,
+      "ebooksPerMonth": 15, "ebookPrice": 6.99,
+      "merchOrdersPerMonth": 6, "merchBasket": 22, "merchMargin": 35,
+      "growth": 40
+    },
+    "high": {
+      "walesToursPerMonth": 4, "walesGroup": 10, "walesShow": 90, "walesTicket": 25,
+      "walesPassesPerMonth": 25, "walesPassPrice": 6,
+      "argPassesPerMonth": 20, "argPassPrice": 5,
+      "argVisitsPerMonth": 8, "argVisitors": 8, "argTicket": 30, "argStartMonth": 13,
+      "ebooksPerMonth": 35, "ebookPrice": 7.99,
+      "merchOrdersPerMonth": 15, "merchBasket": 28, "merchMargin": 40,
+      "growth": 60
+    }
+  },
+  "caveats": [
+    "Gross contribution before payment processing fees (typically about 3 per cent) and before tax.",
+    "Argentina site visits are zero before the first open month; the Patagonia site is a concept only.",
+    "No in-person tour is sold until public-liability cover and landowner permission are confirmed.",
+    "No paid sale had been recorded when this model was published.",
+    "Every figure is an estimate and changes with the inputs."
+  ],
+  "controls": { "cashBudget": 0, "time": "ASAP", "quality": "highest possible with free tools and existing records", "approval": "owner approval required for any external sale, spend or publication" },
+  "links": { "page": "/estate-office/", "highlightReport": "/hr-07-2026-12-23/", "agentContract": "/estate-office/llms.txt" }
+}

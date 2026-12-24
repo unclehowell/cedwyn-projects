@@ -1,7 +1,7 @@
 {
   "schema": "cedwyn.estate-office.model/1",
-  "version": "0.1.0",
-  "date": "2026-12-23",
+  "version": "0.2.0",
+  "date": "2026-12-24",
   "title": "Estate Office revenue model — planning estimates",
   "unit": "GBP",
   "status": "planning estimate; not a financial record, not an offer",
@@ -46,10 +46,11 @@
   "caveats": [
     "Gross contribution before payment processing fees (typically about 3 per cent) and before tax.",
     "Argentina site visits are zero before the first open month; the Patagonia site is a concept only.",
+    "The full ambition is Cedwyn Park, a 220-acre park and manor house plan at /cedwyn-park/. Its capital bands and visitor model are held there, not in this trading forecast.",
     "No in-person tour is sold until public-liability cover and landowner permission are confirmed.",
     "No paid sale had been recorded when this model was published.",
     "Every figure is an estimate and changes with the inputs."
   ],
   "controls": { "cashBudget": 0, "time": "ASAP", "quality": "highest possible with free tools and existing records", "approval": "owner approval required for any external sale, spend or publication" },
-  "links": { "page": "/estate-office/", "highlightReport": "/hr-07-2026-12-23/", "agentContract": "/estate-office/llms.txt" }
+  "links": { "page": "/estate-office/", "highlightReport": "/hr-07-2026-12-23/", "agentContract": "/estate-office/llms.txt", "cedwynPark": "/cedwyn-park/", "cedwynParkModel": "/cedwyn-park/model.json" }
 }

@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>The Estate Office · business plan and revenue forecast · The Project Office</title>
-<meta name="description" content="Estate Office v0.1.0: business case, PRINCE2 controls and a live revenue forecast for Wales tours, Argentina tours, e-books and merchandise. Planning estimates only."/>
+<meta name="description" content="Estate Office v0.2.0: business case, PRINCE2 controls, a live revenue forecast for Wales tours, Argentina tours, e-books and merchandise, and the Cedwyn Park 220-acre master plan for Puerto Madryn. Planning estimates only."/>
 <link rel="stylesheet" href="/assets/p2.css?v=1"/>
 <script src="https://bucklerfamily.estate/ghf-lang/ghf-lang.js?v=2.1.2" defer></script>
 <script src="https://bucklerfamily.estate/ebook/cta.js" defer></script>
@@ -27,13 +27,13 @@
 .eo-total{font-weight:600}
 .eo-csv{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
 </style>
-</head>
+<script src="https://nomenclature.bucklerfamily.estate/wikilinks.js?v=1.0.1" defer data-cedwyn-wikilinks></script>\n</head>
 <body>
 <main class="p2">
 <h1 class="vh">The Estate Office · business plan and revenue forecast</h1>
-<p class="crumb"><a href="/">The Project Office</a> › The Estate Office <span class="pv">v0.1.0 · 23 December 2026</span></p>
+<p class="crumb"><a href="/">The Project Office</a> › The Estate Office <span class="pv">v0.2.0 · 24 December 2026</span></p>
 <ul class="facts">
-<li>Page <b>Estate Office v0.1.0</b></li>
+<li>Page <b>Estate Office v0.2.0</b></li>
 <li>Cash budget <b>£0</b></li>
 <li>Forecast type <b>Planning estimate</b></li>
 <li>Sales recorded to date <b>0</b></li>
@@ -67,6 +67,7 @@
 <a class="card" href="https://bucklerfamily.estate/ebooks/"><b>E-books</b><span>The casebooks and editions on the shelf. One free starter book, then paid editions and bundles. No stock, no postage, no cash upfront.</span></a>
 <a class="card" href="https://bucklerfamily.estate/shop/"><b>Merchandise</b><span>Print-on-demand and pre-order only: maps, plans, art prints, heirloom-style reproductions with clear provenance and licence labels. Paid before production, so stock risk stays at zero.</span></a>
 </div>
+<p class="note"><b>The full ambition:</b> <a href="/cedwyn-park/">Cedwyn Park master plan</a> — a 220-acre Welsh heritage park, manor house, stables, roundhouse, Roman villa, exhibitions, guest rooms and helipad near Puerto Madryn. Multi-million pound programme, five phases, each with its own gate. The offer above is the zero-budget first stage that feeds it.</p>
 <p class="note">Also planned, not forecast here: licensing of images, plans and film to publishers and broadcasters, and paid talks or school sessions. They are kept out of the revenue model until a price and a route exist.</p>
 </div>
 </details>
@@ -103,7 +104,7 @@
 <label class="eo-field">E-book sales per month<input id="ebooksPerMonth" type="number" min="0" step="1" inputmode="numeric"/></label>
 <label class="eo-field">Average e-book price (£)<input id="ebookPrice" type="number" min="0" step="0.5" inputmode="decimal"/></label>
 <label class="eo-field">Merchandise orders per month<input id="merchOrdersPerMonth" type="number" min="0" step="1" inputmode="numeric"/></label>
-<label class="eo-field">Average order value (£)<input id="merchBasket" type="number" min="0" step="1" inputmode="decimal"/></label>
+<label class="eo-field">Average order value (£)<input id="merchBasket" type="number" min="0" step="1" inputmode="numeric"/></label>
 <label class="eo-field">Merchandise margin after print and postage (per cent)<input id="merchMargin" type="number" min="0" max="100" step="1" inputmode="numeric"/></label>
 <label class="eo-field">Volume growth per year (per cent)<input id="growth" type="number" min="0" max="300" step="5" inputmode="numeric"/></label>
 </div></div>
@@ -164,7 +165,7 @@
 </details>
 
 <details class="sec" id="milestones" open>
-<summary><h2>Milestones achieved in this release</h2><span class="pv">23 December 2026</span></summary>
+<summary><h2>Milestones achieved in this release</h2><span class="pv">23–24 December 2026</span></summary>
 <div class="body">
 <table class="t">
 <thead><tr><th>Date</th><th>Milestone</th><th>Evidence</th></tr></thead>
@@ -173,6 +174,7 @@
 <tr><td data-l="Date">23 Dec 2026</td><td data-l="Milestone">PRINCE2 highlight report HR-07 added to the Highlight Reports register and linked from the programme PID.</td><td data-l="Evidence"><a href="/hr-07-2026-12-23/">HR-07</a></td></tr>
 <tr><td data-l="Date">23 Dec 2026</td><td data-l="Milestone">Watchtower v3.5.0: ten verified disclosure-log and transparency pages registered for weekly archiving.</td><td data-l="Evidence">Watchtower release 3.5.0</td></tr>
 <tr><td data-l="Date">23 Dec 2026</td><td data-l="Milestone">Follow-on work packages lodged in the GitHub work ledger and the HubSpot programme queue.</td><td data-l="Evidence">HR-07 milestone ledger</td></tr>
+<tr><td data-l="Date">24 Dec 2026</td><td data-l="Milestone">Estate Office v0.2.0: Cedwyn Park named as the full ambition and linked from the offer; the 220-acre master plan, phases, cost bands and visitor model are published.</td><td data-l="Evidence"><a href="/cedwyn-park/">Cedwyn Park</a>; <a href="/cedwyn-park/model.json">model.json</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -217,10 +219,10 @@ function compute(){
    var y=Math.floor((m-1)/12);
    var v=s.monthly(m)*Math.pow(1+g,y);
    byYear[y]+=v;total+=v;
+   years[y]+=v;
   }
   rows.push({key:s.key,byYear:byYear,total:total});
  });
- years.forEach(function(_,y){rows.forEach(function(row){years[y]+=row.byYear[y];});});
  return {rows:rows,years:years,poa:years[0]+years[1]+years[2],inputs:i};
 }
 function gbp(n){return "£"+Math.round(n).toLocaleString("en-GB");}

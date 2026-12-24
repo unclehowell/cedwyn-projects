@@ -1,0 +1,58 @@
+{
+  "schema": "cedwyn.cedwyn-park.model/1",
+  "version": "0.1.0",
+  "date": "2026-12-24",
+  "title": "Cedwyn Park — master plan and visitor model",
+  "unit": "GBP",
+  "status": "planning estimate; not a financial record, not an offer, not a valuation",
+  "site": {
+    "name": "Cedwyn Park",
+    "place": "Puerto Madryn, Chubut, Patagonia, Argentina",
+    "acres": 220,
+    "state": "concept only: no land owned, no permission held, no funding raised",
+    "zones": [
+      { "ref": "P-01", "label": "Arrival, visitor centre and helipad", "acres": 10 },
+      { "ref": "P-02", "label": "Great House, gardens and guest rooms", "acres": 5 },
+      { "ref": "P-03", "label": "Stables, paddocks and horse breeding", "acres": 55 },
+      { "ref": "P-04", "label": "Llandough parkland: picnics, running, dog trails, events", "acres": 85 },
+      { "ref": "P-05", "label": "Lake and wetland", "acres": 20 },
+      { "ref": "P-06", "label": "Celtic roundhouse and Iron Age village", "acres": 15 },
+      { "ref": "P-07", "label": "Roman villa and ruin", "acres": 10 },
+      { "ref": "P-08", "label": "Barn cinema and events barn", "acres": 2 },
+      { "ref": "P-09", "label": "Shelter belts, nursery, water plant and yard", "acres": 18 }
+    ]
+  },
+  "phases": [
+    { "id": "P0", "label": "Now: concept, studies, site search, 3D master plan", "bandGBP": [0, 400000], "note": "£0 cash now; band applies when studies are bought" },
+    { "id": "P1", "label": "Land and gate: park opens daily", "bandGBP": [1000000, 3000000], "note": "excludes land price" },
+    { "id": "P2", "label": "The Great House rebuilt with ten guest rooms", "bandGBP": [4000000, 9000000] },
+    { "id": "P3", "label": "Story park: lake, roundhouse, Roman villa", "bandGBP": [2000000, 6000000] },
+    { "id": "P4", "label": "Barn cinema, wax models, events barn, heritage hall", "bandGBP": [800000, 2000000] },
+    { "id": "P5", "label": "Stables, paddocks, visitor centre, helipad, solar", "bandGBP": [2500000, 6000000] }
+  ],
+  "capitalTotalBandGBP": [10300000, 26000000],
+  "capitalCaveat": "Order-of-magnitude planning bands. No architect, engineer or builder has priced this. Excludes land and annual running costs.",
+  "streams": [
+    { "id": "entry", "label": "Park entry", "formula": "day visitors per year × entry price" },
+    { "id": "picnic", "label": "Picnics and kiosk", "formula": "day visitors × share buying × average spend" },
+    { "id": "dog", "label": "Dog-walking passes", "formula": "passes per year × pass price" },
+    { "id": "bnb", "label": "Great House guest rooms", "formula": "rooms × occupancy × nights open × room rate" },
+    { "id": "stables", "label": "Stables, livery and riding", "formula": "horses × annual income per horse" },
+    { "id": "events", "label": "Events and group visits", "formula": "events per year × average income per event" },
+    { "id": "helipad", "label": "Helipad landings", "formula": "landings per year × landing fee" }
+  ],
+  "horizon": { "years": 3, "start": "first open year", "growth": "volumes compound yearly at the growth rate" },
+  "scenarios": {
+    "low": { "visitors": 15000, "ticket": 10, "picnicShare": 40, "picnicSpend": 6, "dogPasses": 100, "dogPassPrice": 80, "bbRooms": 10, "bbOccupancy": 35, "bbNights": 300, "bbRate": 120, "horses": 8, "horseFee": 3000, "events": 8, "eventIncome": 2000, "landings": 10, "landingFee": 100, "growth": 15 },
+    "base": { "visitors": 40000, "ticket": 14, "picnicShare": 55, "picnicSpend": 9, "dogPasses": 300, "dogPassPrice": 95, "bbRooms": 10, "bbOccupancy": 55, "bbNights": 340, "bbRate": 160, "horses": 20, "horseFee": 4500, "events": 24, "eventIncome": 4000, "landings": 60, "landingFee": 150, "growth": 25 },
+    "high": { "visitors": 120000, "ticket": 18, "picnicShare": 70, "picnicSpend": 12, "dogPasses": 800, "dogPassPrice": 110, "bbRooms": 10, "bbOccupancy": 75, "bbNights": 350, "bbRate": 220, "horses": 40, "horseFee": 6000, "events": 60, "eventIncome": 8000, "landings": 400, "landingFee": 250, "growth": 35 }
+  },
+  "caveats": [
+    "Gross contribution before payment fees, tax and all running costs (staff, insurance, water, power, feed, maintenance).",
+    "Running costs are not yet priced and will be large; a whole-life cost model is a P0 work package.",
+    "No land is owned. No permit, air-traffic agreement, water permit or zoning approval is held.",
+    "Every figure is an estimate and changes with the inputs."
+  ],
+  "controls": { "cashBudgetNow": 0, "time": "ASAP", "quality": "every room, exhibit and landscape feature dated, graded and sourced", "scope": "ambition fixed and full; delivery phased", "approval": "owner approval required for any land deal, spend, permit or public promise" },
+  "links": { "page": "/cedwyn-park/", "estateOffice": "/estate-office/", "estateOfficeModel": "/estate-office/model.json", "p1Project": "/p1-argentina-museum/" }
+}

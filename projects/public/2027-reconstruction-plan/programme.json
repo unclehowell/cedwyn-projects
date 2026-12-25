@@ -1,0 +1,1798 @@
+{
+  "schema": "ghf-2027-reconstruction-programme/1.0.0",
+  "programme_id": "GHF-2027-RECON",
+  "title": "Great House Farm / Tŷ Mawr — 2027 Forensic Reconstruction, Records Recovery and Dual-World Programme",
+  "baseline_date": "2026-12-25",
+  "status": "APPROVED_BASELINE_2026-12-25",
+  "method": "PRINCE2 7 tailored: continued business justification, learn from experience, defined roles, manage by stages, manage by exception, focus on products, tailor to the project.",
+  "objectives": [
+    "Reconstruct the documented history of Great House Farm / Tŷ Mawr, its occupants, family, estate, parcels, rights, buildings, landscape and eventual redevelopment.",
+    "Create a source-linked and confidence-graded Wales 3D world showing the historic estate, its later dismantling and the land's transformation into the modern housing estate.",
+    "Create a complementary Argentina 3D world beginning at ground zero with site selection, planning, permissions, land development, infrastructure, water and irrigation, construction and landscape formation, ending with an evidence-graded representation of the house and estate in their former glory.",
+    "Identify surviving documentary, physical, photographic, archaeological, digital and oral-history artifacts; locate their current and previous custodians; seek preservation and low/no-cost access; and assess possible museum copies, loans, donations or custody only after ownership, rights, condition and cost checks.",
+    "Use lawful sequential disclosure and complaint routes, with predetermined next actions for every response state, while keeping the daily workload within the five-action cap."
+  ],
+  "story_architecture": {
+    "before_1667": [
+      {
+        "date": "1547",
+        "event": "Herbert–Vaughan 1,000-year lease of Cydwin; source lead EV-0002; verify original instrument and land description.",
+        "status": "RECORD-LED / VERIFY"
+      },
+      {
+        "date": "1552",
+        "event": "Bute estate record names Cedfin or Tŷ Mawr Farm; EV-0003; verify the original entry, spelling and property identity.",
+        "status": "RECORD-LED / VERIFY"
+      },
+      {
+        "date": "1647",
+        "event": "Herbert v Willis refers to Llandough; possible surname resemblance to Williams is only a search lead.",
+        "status": "CANDIDATE"
+      },
+      {
+        "date": "1648",
+        "event": "Herbert v Watkins refers to Llandough; contextual case lead, not proof of family connection.",
+        "status": "CANDIDATE"
+      },
+      {
+        "date": "1667",
+        "event": "Family occupation is the reported starting point to test against primary sources; do not present it as proven until the source chain is established.",
+        "status": "FAMILY ACCOUNT / UNRESOLVED"
+      },
+      {
+        "date": "1701",
+        "event": "Mathew v Lord Lisburne refers to Llandough; Mathew/Mathews name variant to investigate.",
+        "status": "CANDIDATE"
+      },
+      {
+        "date": "1770",
+        "event": "Vaughan-to-Mathews sale reported in diary; working lead only until deed/abstract and parcel match are verified.",
+        "status": "WORKING LEAD"
+      }
+    ],
+    "occupation_chain": "Reconstruct each occupier in chronological order: Williams; Reynold(s); Vaughan; Matthews/Mathews; Gedrych/Gedrich/Gedrick; and any additional verified occupiers. Show each person, household, tenancy, ownership, employment or other relationship separately; do not assume a surname match establishes identity.",
+    "later_events": [
+      {
+        "date": "1824",
+        "event": "Stewart survey, plan 19, Cedfin/Tŷ Mawr Farm; test the proposed Williams-to-Gedrick occupancy change against the original plan and schedule.",
+        "status": "SOURCE-LED / OCCUPATION CHANGE UNPROVED"
+      },
+      {
+        "date": "1855",
+        "event": "John Williams reported as tenant of Llandough Farm; test whether this is the same holding as Great House/Tŷ Mawr.",
+        "status": "CANDIDATE"
+      },
+      {
+        "date": "1904",
+        "event": "John Williams of Llandough Farm attends the Bute rent audit dinner (EV-0227); identity and holding still require proof.",
+        "status": "SOURCE-LED / IDENTITY TEST"
+      },
+      {
+        "date": "1905–1924",
+        "event": "Bute–Cardiff Corporation conveyance, 1916 tenancy and 1924 Bute–Corbett drainage agreement; obtain complete instruments and plans before asserting ownership, easement or land extent.",
+        "status": "PRIMARY INSTRUMENTS REQUIRED"
+      },
+      {
+        "date": "1939–1987",
+        "event": "Parcel-specific agreements, tenancy and possession records, registration applications and BP v Buckler [1987] EWCA Civ 2; preserve the A1/A2/B/C distinctions and identify the precise land each document concerns.",
+        "status": "FORENSIC PARCEL AUDIT"
+      },
+      {
+        "date": "1988–1989",
+        "event": "Eviction and demolition of Great House; reconstruct the decision chain, parties, contractors, notices, site operations, photographs and survey records with exact dates and provenance.",
+        "status": "PRIMARY RECORD RECOVERY"
+      },
+      {
+        "date": "1994",
+        "event": "Archaeological work at the St Dochdwy's / Great House area and adjacent Llandough sites; separate Great House Farm records from Llandough Farm / Kiss Frog Roman villa material.",
+        "status": "SITE / ACCESSION DISAMBIGUATION"
+      },
+      {
+        "date": "1995 onward",
+        "event": "Reconcile excavation archives, subsequent land transfers, planning and construction, road/drainage/utilities, plot boundaries, housebuilding and the present housing estate.",
+        "status": "CHRONOLOGY TO PRESENT"
+      }
+    ],
+    "after_story": "The closing Wales sequence must trace what happened to each parcel and surviving landscape feature after the house's removal: ownership and control, planning, roads and services, site preparation, construction phases, plot formation, surviving open space, woodland, watercourses and modern property layout. The present housing estate is the final state of the Welsh tour, not an unexplained jump."
+  },
+  "worlds": [
+    {
+      "id": "W1",
+      "name": "Wales — historical estate and deconstruction",
+      "route": "/wales/",
+      "repo": "cedwyn-wales-3d",
+      "scope": [
+        "pre-1667 context and source-led family chronology",
+        "occupier/household sequence and social history",
+        "parcel/title/tenancy/rights overlays A1, A2, B and provisional C",
+        "house phases, rooms, outbuildings, farmyard, garden/orchard, field systems, woodland and water",
+        "estate transactions, roads, drainage, utilities, archaeology and site works",
+        "1988 eviction and demolition, later development, construction phases and present housing estate"
+      ],
+      "acceptance": "Every visible building, boundary, scene, object and dated event has a stable evidence link, confidence/status, alternative reading where contested, and a reproducible geometry or clearly marked illustrative reconstruction."
+    },
+    {
+      "id": "W2",
+      "name": "Argentina — ground-zero reconstruction",
+      "route": "/argentina/",
+      "repo": "cedwyn-argentina-3d",
+      "scope": [
+        "site-search options and criteria; no site presumed selected",
+        "title/cadastral survey, legal access, permitted use and community context",
+        "planning and regulatory sequence, environmental and heritage approvals",
+        "topography, geology, wind/climate, hydrology, water rights, supply and irrigation feasibility",
+        "access, roads, power, water, wastewater, drainage, services and construction logistics",
+        "groundworks, foundations, shell, roof, services, finishes, interiors, farm buildings, garden/orchard, woodland and water features",
+        "museum layout, accessible visitor route, collections, archive custody and conservation"
+      ],
+      "acceptance": "The world visibly starts from a surveyed blank site and shows each future development phase as a dated, costed and permission-dependent sequence. The final Great House/estate scene is evidence-graded and clearly distinguishes reconstruction from an existing historic site."
+    }
+  ],
+  "evidence_standard": {
+    "statuses": [
+      "VERIFIED",
+      "REPORTED BY ANOTHER AGENT",
+      "FAMILY ACCOUNT",
+      "INFERENCE",
+      "CANDIDATE",
+      "UNRESOLVED",
+      "CONTRADICTED"
+    ],
+    "rules": [
+      "Preserve original bytes/image/document before transcription or interpretation.",
+      "Record creator, date, title, reference, location, custody, acquisition/transfer history, version, pages, image/scan details, checksum when available and rights.",
+      "Separate original source facts, family testimony, secondary reporting, transcription and project interpretation.",
+      "Record supporting and contrary sources and alternative explanations; do not silently overwrite earlier versions.",
+      "Every 3D component/event must point to one or more source IDs and carry a confidence label; illustrative geometry must be labelled.",
+      "Do not merge similarly named people, properties, parcels or legal entities without independent identity evidence.",
+      "The reported 1667 start, the Cedwyn Estate concept, the 1824 Williams/Gedrick change and the possible John Williams/Llandough Farm identity remain hypotheses until tested."
+    ],
+    "scope_caveat": "An atom-by-atom reconstruction of every molecule or every thought ever held by every person is not physically or evidentially achievable. The project will pursue the highest practicable fidelity through primary records, oral history with consent, measured survey, photogrammetry, LiDAR, existing archaeological datasets and permitted non-invasive geophysics/environmental work. No invasive sampling, trespass or unpermitted access."
+  },
+  "artifact_families": [
+    "Title deeds, conveyances, abstracts, leases, rentals, estate accounts, manorial court rolls, wills, probate, family papers and correspondence.",
+    "Tithe, estate, valuation, enclosure, cadastral, Ordnance Survey, railway, highway, drainage, sewer, water, utility and planning maps; field books, plans and survey notebooks.",
+    "Planning applications, committee and council minutes, building-control files, demolition notices, CPO/land acquisition, design briefs, contractor tenders, site diaries, invoices, risk assessments and completion records.",
+    "Eviction, court, police, bailiff, CPS, MOD, solicitor, litigation, conveyancing, registration and enforcement records.",
+    "Archaeological project designs, written schemes, HER/NMR records, context sheets, site diaries, trench plans, finds registers, burial records, sample registers, photographs, conservation reports, archive deposition forms, accession catalogues and raw datasets.",
+    "Historic photographs, negatives, slides, glass plates, aerial photographs, film, television/radio broadcasts, press cuttings, oral histories and privately held family images.",
+    "Environmental, geological, hydrological, flood, ecology, woodland, quarry, common-land, irrigation, water-rights, drainage, soil and landscape records.",
+    "Digital records: email, shared drives, case-management systems, databases, spreadsheets, GIS, CAD/BIM, backups, metadata, version history, web pages, APIs, social posts and deleted/archived content where lawfully retrievable.",
+    "Physical artifacts: building fabric, bricks, tiles, timber, ironwork, fixtures, fittings, tools, farm equipment, archaeological finds, samples, labels and packaging; record provenance and lawful ownership before any movement.",
+    "Museum and archive collection data: accession/deaccession registers, object histories, donor/loan agreements, conservation files, rights/licences, reproduction orders, transfer schedules and audit trails."
+  ],
+  "preservation_email_protocol": {
+    "recipients": "Records Manager / Departmental Records Officer / FOI-EIR lead / archivist / HER or collection manager / records custodian; add predecessor/successor organisation only where evidence identifies it.",
+    "core_questions": [
+      "Do you hold the requested record now, in any format or system, including off-site storage, shared drives, email, archived systems, backups, image repositories, catalogues and metadata?",
+      "Have you ever held it, created it, commissioned it, received it, indexed it, inspected it, relied on it or transferred it, even if it is no longer held?",
+      "If you do not hold it now, when did custody end, who received it, what accession/transfer/reference was used, and is the transfer inventory or receipt held?",
+      "If it was destroyed or disposed of, what schedule, authority, approval, date, method, log, retention rule and destruction certificate exist?",
+      "If you never held it, which body, predecessor, successor, contractor, archive, deposit repository or other organisation would ordinarily have created or held it?",
+      "Which repositories, systems, names, aliases, date ranges, reference numbers and physical locations were searched, by whom, and what were the limits of the search?",
+      "Are there related records that identify the document, its author, attachments, plans, photographs, sample, object, later use or later transfer?",
+      "Can a free digital copy, catalogue extract, reading-room inspection, remote viewing or existing digitised version be supplied before any paid reproduction is considered?"
+    ],
+    "preservation_ask": "Ask the recipient to flag the identified records and metadata to the responsible records/collection manager and retain them pending completion of the identified request, review or agreed access process, subject to its lawful retention duties and any applicable disposal rules. Make clear this is a preservation request, not an assertion that the email itself creates a statutory legal hold.",
+    "cost_and_custody": "No fee, paid copy, appointment, visit, purchase, donation, loan or transfer is accepted or committed to by the email. First establish existence, provenance, ownership, rights, condition, conservation needs, export/import requirements, insurance and the lawful custodian. Remote/free routes are exhausted first."
+  },
+  "escalation_ladder": [
+    {
+      "step": 1,
+      "name": "Record map and exact request",
+      "action": "Name the record or record family, date range, creator, likely holder, aliases, reference, relevant land/parcel, answer test and why the recipient is within scope. Search public catalogues first."
+    },
+    {
+      "step": 2,
+      "name": "Preservation enquiry by email",
+      "action": "Send a tailored records-preservation request to the records manager/archive custodian; ask current/former custody, transfer, disposal and normal-holder questions. Do not conflate this with the formal information request."
+    },
+    {
+      "step": 3,
+      "name": "Correct access route",
+      "action": "FOIA for recorded information held by a covered public authority; EIR where the information is environmental; UK GDPR SAR only for the requester's personal data; archive/catalogue access, court rules, land-register routes or voluntary enquiry where FOI does not apply."
+    },
+    {
+      "step": 4,
+      "name": "Initial response / clarification",
+      "action": "Diary the statutory clock from actual receipt. FOIA normally 20 working days under s10; EIR normally 20 working days, with a limited regulation 7 extension to 40 and regulation 10 transfer where the recipient believes another authority holds the information."
+    },
+    {
+      "step": 5,
+      "name": "Internal review / representations",
+      "action": "For EIR, make written regulation 11 representations within 40 working days and the authority must decide within 40 working days. For FOIA, use the authority's review process; ICO good practice is usually 20 working days and no more than 40 in exceptional cases."
+    },
+    {
+      "step": 6,
+      "name": "ICO",
+      "action": "If still unresolved, or no response after follow-up, complain to the ICO under the applicable FOI/EIR route. For a final response or last substantive contact, use the ICO's current six-week expectation as the safe planning target; distinguish no-response cases and later substantive contact."
+    },
+    {
+      "step": 7,
+      "name": "First-tier Tribunal (Information Rights)",
+      "action": "Appeal a reviewable ICO decision notice within 28 days of service. The Tribunal is not a general appeal from the authority's first response. Any onward appeal is on a point of law and requires the applicable permission and time-limit checks."
+    },
+    {
+      "step": 8,
+      "name": "Separate service complaint and Ombudsman",
+      "action": "Use the body's own service/complaint procedure for maladministration or service failure, then PSOW for eligible Welsh public bodies after the body has a reasonable chance to resolve it (normally within 12 months). For UK government services in the PHSO remit, complete the body's complaint route and use the MP referral filter; normally within 12 months."
+    },
+    {
+      "step": 9,
+      "name": "Other lawful access routes",
+      "action": "Use CPR 5.4C for qualifying public court records; permission may be needed for other filed documents. Use Public Records Act/TNA and Place of Deposit processes for public-record selection, preservation and transfer information; archive reading rooms and collection enquiries for non-public holdings; HMLR/Companies House official routes for registry records."
+    }
+  ],
+  "decision_logic": [
+    "A complete, responsive disclosure is independently checked, indexed and closed; it does not trigger an unnecessary complaint.",
+    "A partial response creates new QIDs for the unanswered portions; the answered portions remain closed.",
+    "A not-held answer triggers a custody chain: current holder → former holder → creator/commissioner → predecessor/successor → transfer recipient → place of deposit → normal/expected holder. Ask whether the recipient would have held the record if anyone did.",
+    "A destroyed/disposed answer triggers retention schedule, authority, log, date/method, approval, transfer and destruction certificate questions; absence of a record is not proof of deliberate destruction.",
+    "A refusal triggers an internal review/representation and then the correct regulator route if the grounds remain unresolved. No stage is skipped, but a stage that is not legally available is documented as unavailable with reasons.",
+    "A response never pauses the programme. It changes the scheduled outcome branch; the next fixed work package continues."
+  ],
+  "controls": {
+    "daily_manual_action_cap": 5,
+    "max_new_statutory_requests_per_day": 2,
+    "reserved_daily_slots": "Two scheduled research/custody actions plus up to three statutory deadline, response-analysis or escalation actions. Statutory and tribunal deadlines take priority; if a day would exceed five, move only the lowest-priority discretionary research item to the next pre-defined reserve slot, never move a legal deadline.",
+    "no_spend": "Zero-spend baseline. No paid copies, visits, reproduction, fees, purchases or bookings without a separate, explicit Executive decision.",
+    "communications": "Drafts and preservation requests are prepared in advance; external emails and formal complaints remain subject to the current Hive/exact-version review and Executive send authority.",
+    "moratorium": "No direct correspondence to Cadw, Welsh Government or Rural Payments Wales before 8 June 2027. Use ICO routes where already in scope; direct contact may be reconsidered from 8 June after checking the current position.",
+    "no_vexation": "Do not duplicate a resolved or active question. Escalate only a defined unresolved issue through a relevant route. No allegation or complaint simply because a recipient has replied; no repetitive or harassing contact.",
+    "privacy": "Oral testimony, personal data, addresses, private archives and third-party correspondence are handled with consent, lawful basis, minimisation and controlled publication."
+  },
+  "stages": [
+    {
+      "id": "P0",
+      "period": "25–31 December 2026",
+      "name": "Mobilisation and handover",
+      "exit": "Carry over #415 and #609 deadlines; correct stale legal timing markers; verify open 2026 correspondence, attachments, preservation confirmations, HubSpot task ownership and baseline decisions."
+    },
+    {
+      "id": "P1",
+      "period": "4 January–31 March 2027",
+      "name": "Forensic records mapping and question design",
+      "exit": "88 lanes mapped; complete custodian/creator/transfer tree; artifact register and source QIDs; preservation email pack; source-led chronology; two 3D-world product descriptions; signed PID, owners, tolerances and stage-end assurance."
+    },
+    {
+      "id": "P2",
+      "period": "1 April–30 June 2027",
+      "name": "Preservation, disclosure and parallel archive recovery",
+      "exit": "Approved preservation emails and precise requests issued in staggered waves; free catalogues, digital copies and remote access exhausted first; archive/collection access options identified; every response has a timed next action."
+    },
+    {
+      "id": "P3",
+      "period": "1 July–30 September 2027",
+      "name": "Reviews, escalation and model construction",
+      "exit": "Each unresolved disclosure has its lawful review/ICO/complaint/tribunal route tested; artifact provenance and rights mapped; Wales 3D reconstruction and Argentina ground-zero scenario have validated prototype scenes."
+    },
+    {
+      "id": "P4",
+      "period": "1 October–17 December 2027",
+      "name": "Integrated tours, custody proposals and year-end assurance",
+      "exit": "Two linked 3D worlds reach source-graded beta; museum collection/custody options have written provenance and rights checks; full QID disposition report, independent review and 2028 decision pack completed."
+    }
+  ],
+  "monthly_calendar": [
+    {
+      "month": "January",
+      "dates": "4–29 January",
+      "focus": "Live deadline/carryover sprint; 88-recipient map begins 11 January; 2 lane-analysis actions per working day; preserve the Cardiff Council EIR extension dates 29 January and 11 February."
+    },
+    {
+      "month": "February",
+      "dates": "1–26 February",
+      "focus": "Complete the 88-lane mapping; trace predecessor/successor bodies and likely archive deposits; review not-held, destroyed, transferred and partially disclosed cases; draft tailored preservation emails."
+    },
+    {
+      "month": "March",
+      "dates": "1–31 March",
+      "focus": "Artifact census; source/authenticity and rights checks; building, parcel, water, road and development chronology; PRINCE2 P1 gate 31 March."
+    },
+    {
+      "month": "April",
+      "dates": "1–30 April",
+      "focus": "First staggered email wave to verified non-restricted holders; preservation confirmations; first batch of precise statutory requests, never more than two per day."
+    },
+    {
+      "month": "May",
+      "dates": "4–28 May",
+      "focus": "Second disclosure and archive wave; archaeological, heritage, land-title, planning, building-control and utility record families; no paid orders."
+    },
+    {
+      "month": "June",
+      "dates": "1–30 June",
+      "focus": "Prepare Cadw/Welsh Government/RPW package without contact through 7 June; review moratorium and open permitted first contact from 8 June if still needed; continue responses and archive work."
+    },
+    {
+      "month": "July",
+      "dates": "1–30 July",
+      "focus": "Internal reviews, EIR representations, no-response follow-ups, ICO complaint packs and source reconciliation; begin validated Wales/Argentina prototype scenes."
+    },
+    {
+      "month": "August",
+      "dates": "2–27 August",
+      "focus": "ICO and eligible regulator submissions; archive catalogue and copy/access negotiations; oral-history collection with informed consent; 3D materials/terrain review."
+    },
+    {
+      "month": "September",
+      "dates": "1–30 September",
+      "focus": "Eligible PSOW/PHSO service complaints and Tribunal decisions only where jurisdiction/prerequisites/time limits are met; complete source-linked scene review."
+    },
+    {
+      "month": "October",
+      "dates": "1–29 October",
+      "focus": "Wales deconstruction sequence and parcel change layers; Argentina ground-zero plan, regulatory matrix, site and water feasibility scenario."
+    },
+    {
+      "month": "November",
+      "dates": "1–26 November",
+      "focus": "Integrated 3D beta, artifact/museum custody proposals, provenance rights and conservation checks, independent red-team and visitor-testing."
+    },
+    {
+      "month": "December",
+      "dates": "1–17 December",
+      "focus": "Accept 2027 products, publish only approved public-safe material, disposition unresolved questions, archive versioned sources and approve 2028 options."
+    }
+  ],
+  "special_deadlines": [
+    {
+      "date": "2027-01-04",
+      "item": "First working-day review of 31 December carryovers; batch actions across 4–8 January under the five-action daily cap."
+    },
+    {
+      "date": "2027-01-06",
+      "item": "Preservation confirmations: MHCLG FOI2026/40647, National Library of Scotland (OS ST1673) and Charles Close Society."
+    },
+    {
+      "date": "2027-01-07",
+      "item": "ICO 28-day checkpoint: IC-613983-L6V2 (Welsh Government/Cadw). No direct contact to those bodies."
+    },
+    {
+      "date": "2027-01-11",
+      "item": "Mount Stuart January follow-up after its external-enquiry pause."
+    },
+    {
+      "date": "2027-01-12",
+      "item": "RCAHMW RC26-0485 narrowed request response target."
+    },
+    {
+      "date": "2027-01-13",
+      "item": "Cardiff Council FOI26905 original due date and ICO status checkpoints IC-618033-Z8P8 / IC-618109-F4Z0; reconcile later extension or subsequent notice before action."
+    },
+    {
+      "date": "2027-01-26",
+      "item": "MHCLG FOI2026/40647 substantive response target; check latest acknowledgement and actual date."
+    },
+    {
+      "date": "2027-01-29",
+      "item": "Cardiff Council EIR FOI26793, FOI26795 and FOI26796 extended response dates."
+    },
+    {
+      "date": "2027-02-11",
+      "item": "Cardiff Council FOI26905 extended response date."
+    },
+    {
+      "date": "2027-06-08",
+      "item": "End of direct-contact moratorium for Cadw/Welsh Government/RPW; reconsider only after checking status and existing ICO routes."
+    }
+  ],
+  "ico_recalibration": {
+    "rule": "The ICO's six-week expectation is a case-handling expectation for FOI/EIR complaints after an actual final response or last substantive contact. It is not a statutory limitation period. It does not run from a missed response deadline or merely from the date an internal review was due. For no-response cases, follow up, establish the continuing failure and use the applicable no-response complaint route. Data-protection/SAR complaints are separate and are not governed by this FOI/EIR six-week expectation.",
+    "six_week_targets": [
+      {
+        "source": "H-57 Llandough Community Council FOI/EIR internal review outcome dated 10 Nov 2026",
+        "target": "2026-12-22",
+        "condition": "Only if this was an actual final response; immediately check whether an ICO complaint was already lodged or remains admissible."
+      },
+      {
+        "source": "H-57 Llandough Community Council narrowed FOI/EIR response dated 17 Nov 2026",
+        "target": "2026-12-29",
+        "condition": "Only if this was an actual final response or last substantive contact."
+      },
+      {
+        "source": "H-61 National Archives internal review response dated 18 Nov 2026",
+        "target": "2026-12-30",
+        "condition": "Only if 18 Nov was the actual final response; urgently check status and any prior complaint."
+      },
+      {
+        "source": "H-63 RCAHMW RC26-0485 cost-limit refusal dated 7 Dec 2026",
+        "target": "2027-01-18",
+        "condition": "FOI/EIR complaint planning target from actual refusal."
+      },
+      {
+        "source": "H-66 MOD FOI2026/30392 s12(2) refusal dated 15 Dec 2026",
+        "target": "2027-01-26",
+        "condition": "FOI/EIR target from actual refusal, subject to internal-review chronology."
+      },
+      {
+        "source": "H-67 South Wales Police FOI 1040/26 internal-review outcome 1568/26 dated 17 Dec 2026",
+        "target": "2027-01-28",
+        "condition": "FOI/EIR target from actual final internal-review response."
+      },
+      {
+        "source": "H-68 South Wales Police FOI 1524/26 response dated 18 Dec 2026",
+        "target": "2027-01-29",
+        "condition": "If response was final, calculate from the last substantive contact and reconcile any internal review."
+      },
+      {
+        "source": "H-69 Welsh Government/Cadw ATISN 26-0425 s14(1) refusal dated 18 Dec 2026",
+        "target": "2027-01-29",
+        "condition": "ICO route only while the 8 June 2027 direct-contact restriction remains in force."
+      },
+      {
+        "source": "H-70 CPS FOI 14786 internal review",
+        "target": "2027-02-11",
+        "condition": "Only if a final review response was actually issued on 31 Dec 2026; if missed, follow the no-response route instead."
+      },
+      {
+        "source": "H-71 Vale of Glamorgan Council internal reviews 00210772 and 00211463",
+        "target": "2027-02-11",
+        "condition": "Only if final review responses were actually issued on 31 Dec 2026; if missed, follow the no-response route instead."
+      },
+      {
+        "source": "H-72 Vale of Glamorgan Council 2020/01590/HYB",
+        "target": "2027-03-01",
+        "condition": "Only if the 18 Jan 2027 response was an actual final response; recalculate from later substantive correspondence if any."
+      }
+    ],
+    "separate_cases": [
+      {
+        "source": "H-56 South Wales Police SAR refusal dated 4 Nov 2026",
+        "route": "Data-protection / SAR complaint route; do not apply the FOI/EIR six-week expectation. Verify the actual response and any follow-up."
+      },
+      {
+        "source": "H-57 Llandough Community Council SAR dated 13 Nov 2026",
+        "route": "Data-protection / SAR complaint route; separate from the FOI/EIR internal-review and narrowed-request targets."
+      },
+      {
+        "source": "H-62 HM Land Registry SAR answered 20 Nov 2026",
+        "route": "Data-protection / SAR complaint route; do not apply the FOI/EIR six-week expectation."
+      },
+      {
+        "source": "H-64 HMRC/VOA IR2026/126226 response was due 9 Dec 2026",
+        "route": "No-response / overdue internal-review route if no substantive answer; do not calculate six weeks from the due date."
+      },
+      {
+        "source": "H-65 Vale of Glamorgan Council IRs 00210772 and 00211463 missed 11 Dec 2026",
+        "route": "No-response / overdue internal-review route if no substantive answer; do not calculate six weeks from the missed due date."
+      },
+      {
+        "source": "H-70 CPS and H-71 Vale internal reviews due 31 Dec 2026",
+        "route": "If no actual final response by 31 Dec, chase and use the no-response route. Only if an actual final response is issued on that date would 11 Feb 2027 be a six-week planning target."
+      }
+    ]
+  },
+  "daily_lane_calendar": [
+    {
+      "date": "2027-01-11",
+      "slot_1": "sp27-01",
+      "slot_1_name": "Vale of Glamorgan Council",
+      "slot_2": "sp27-02",
+      "slot_2_name": "Dŵr Cymru Welsh Water",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "slot_1": "sp27-03",
+      "slot_1_name": "Llandough Community Council",
+      "slot_2": "sp27-04",
+      "slot_2_name": "South Wales Police",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "slot_1": "sp27-05",
+      "slot_1_name": "HM Land Registry",
+      "slot_2": "sp27-06",
+      "slot_2_name": "Wales Office",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "slot_1": "sp27-07",
+      "slot_1_name": "Prime Minister's Office",
+      "slot_2": "sp27-08",
+      "slot_2_name": "The National Archives",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "slot_1": "sp27-09",
+      "slot_1_name": "Amgueddfa Cymru — Museum Wales",
+      "slot_2": "sp27-10",
+      "slot_2_name": "BP (Archive / BP plc)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "slot_1": "sp27-11",
+      "slot_1_name": "Cadw and Welsh Government (incl. PEDW)",
+      "slot_2": "sp27-12",
+      "slot_2_name": "Cardiff / Vale Register Office",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "slot_1": "sp27-13",
+      "slot_1_name": "Cardiff and Vale University Health Board",
+      "slot_2": "sp27-14",
+      "slot_2_name": "Cotswold Archaeology",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "slot_1": "sp27-15",
+      "slot_1_name": "Crown Prosecution Service",
+      "slot_2": "sp27-16",
+      "slot_2_name": "Glamorgan Archives (Cardiff Council)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "slot_1": "sp27-17",
+      "slot_1_name": "Heneb (formerly GGAT) — HER",
+      "slot_2": "sp27-18",
+      "slot_2_name": "House of Commons PACAC",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "slot_1": "sp27-19",
+      "slot_1_name": "ITV Archive",
+      "slot_2": "sp27-20",
+      "slot_2_name": "Independent Complaints Reviewer (HMLR)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "slot_1": "sp27-21",
+      "slot_1_name": "Information Commissioner's Office",
+      "slot_2": "sp27-22",
+      "slot_2_name": "Linklaters — archives",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "slot_1": "sp27-23",
+      "slot_1_name": "Ministry of Defence",
+      "slot_2": "sp27-24",
+      "slot_2_name": "Ministry of Justice / HMCTS",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "slot_1": "sp27-25",
+      "slot_1_name": "National Counter Terrorism Security Office",
+      "slot_2": "sp27-26",
+      "slot_2_name": "National Library of Wales",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "slot_1": "sp27-27",
+      "slot_1_name": "Northern Ireland Office",
+      "slot_2": "sp27-28",
+      "slot_2_name": "Ordnance Survey",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "slot_1": "sp27-29",
+      "slot_1_name": "Parliamentary and Health Service Ombudsman",
+      "slot_2": "sp27-30",
+      "slot_2_name": "Persimmon Homes",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-01",
+      "slot_1": "sp27-31",
+      "slot_1_name": "RCAHMW — National Monuments Record",
+      "slot_2": "sp27-32",
+      "slot_2_name": "Rhondda Cynon Taf Council",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-02",
+      "slot_1": "sp27-33",
+      "slot_1_name": "SRA / Law Society / Bar regulators",
+      "slot_2": "sp27-34",
+      "slot_2_name": "Senedd (Members and committees)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-03",
+      "slot_1": "sp27-35",
+      "slot_1_name": "Stephen Doughty MP",
+      "slot_2": "sp27-36",
+      "slot_2_name": "The Postal Museum",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-04",
+      "slot_1": "sp27-37",
+      "slot_1_name": "Vale of Glamorgan MP (Kanishka Narayan; earlier Alun Cairns)",
+      "slot_2": "sp27-38",
+      "slot_2_name": "Vale of Glamorgan — councillors / scrutiny",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-05",
+      "slot_1": "sp27-39",
+      "slot_1_name": "WhatDoTheyKnow (authority unidentified)",
+      "slot_2": "sp27-40",
+      "slot_2_name": "Coroner's Service (RCT Council)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-08",
+      "slot_1": "sp27-41",
+      "slot_1_name": "Defra",
+      "slot_2": "sp27-42",
+      "slot_2_name": "Historic England",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-09",
+      "slot_1": "sp27-43",
+      "slot_1_name": "Local Government Association / WLGA",
+      "slot_2": "sp27-44",
+      "slot_2_name": "Mount Stuart (Bute archive)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-10",
+      "slot_1": "sp27-45",
+      "slot_1_name": "Public Services Ombudsman for Wales",
+      "slot_2": "sp27-46",
+      "slot_2_name": "Transport for Wales",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-11",
+      "slot_1": "sp27-47",
+      "slot_1_name": "Valuation Office Agency / HMRC",
+      "slot_2": "sp27-48",
+      "slot_2_name": "Archaeology Data Service",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-12",
+      "slot_1": "sp27-49",
+      "slot_1_name": "Audit Wales",
+      "slot_2": "sp27-50",
+      "slot_2_name": "Church of England archives (Lambeth Palace Library)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-15",
+      "slot_1": "sp27-51",
+      "slot_1_name": "Government Legal Department (Bona Vacantia)",
+      "slot_2": "sp27-52",
+      "slot_2_name": "BT Archives",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-16",
+      "slot_1": "sp27-53",
+      "slot_1_name": "Blake Morgan LLP",
+      "slot_2": "sp27-54",
+      "slot_2_name": "Natural England",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-17",
+      "slot_1": "sp27-55",
+      "slot_1_name": "Department for Culture, Media and Sport",
+      "slot_2": "sp27-56",
+      "slot_2_name": "Arts Council England",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-18",
+      "slot_1": "sp27-57",
+      "slot_1_name": "British Geological Survey",
+      "slot_2": "sp27-58",
+      "slot_2_name": "Cambridge University Collection of Aerial Photography (CUCAP)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "slot_1": "sp27-59",
+      "slot_1_name": "Capital Law",
+      "slot_2": "sp27-60",
+      "slot_2_name": "Cardiff Central Library",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-22",
+      "slot_1": "sp27-61",
+      "slot_1_name": "Cardiff Council",
+      "slot_2": "sp27-62",
+      "slot_2_name": "Chambers Wales South East Wales",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-23",
+      "slot_1": "sp27-63",
+      "slot_1_name": "Companies House",
+      "slot_2": "sp27-64",
+      "slot_2_name": "Darwin Gray",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-24",
+      "slot_1": "sp27-65",
+      "slot_1_name": "FSB Wales (Federation of Small Businesses)",
+      "slot_2": "sp27-66",
+      "slot_2_name": "Forest of Cardiff (registered charity)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-25",
+      "slot_1": "sp27-67",
+      "slot_1_name": "Glamorgan Federation of Women's Institutes",
+      "slot_2": "sp27-68",
+      "slot_2_name": "Health and Safety Executive",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-02-26",
+      "slot_1": "sp27-69",
+      "slot_1_name": "Historic Buildings & Places",
+      "slot_2": "sp27-70",
+      "slot_2_name": "Hugh James (successor to John Loosemore & Co.)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-03-01",
+      "slot_1": "sp27-71",
+      "slot_1_name": "Loosemores (successor to John Loosemore & Co.)",
+      "slot_2": "sp27-72",
+      "slot_2_name": "Mid and West Wales Fire and Rescue Service",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-03-02",
+      "slot_1": "sp27-73",
+      "slot_1_name": "Modern Records Centre (University of Warwick)",
+      "slot_2": "sp27-74",
+      "slot_2_name": "National Collection of Aerial Photography (Historic Environment Scotland)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-03-03",
+      "slot_1": "sp27-75",
+      "slot_1_name": "Natural Resources Wales",
+      "slot_2": "sp27-76",
+      "slot_2_name": "Network Rail",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "slot_1": "sp27-77",
+      "slot_1_name": "Open Spaces Society",
+      "slot_2": "sp27-78",
+      "slot_2_name": "RICS (Royal Institution of Chartered Surveyors)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-03-05",
+      "slot_1": "sp27-79",
+      "slot_1_name": "SEWBReC (South East Wales Biodiversity Records Centre)",
+      "slot_2": "sp27-80",
+      "slot_2_name": "SPAB (Society for the Protection of Ancient Buildings)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "slot_1": "sp27-81",
+      "slot_1_name": "SFO",
+      "slot_2": "sp27-82",
+      "slot_2_name": "The Georgian Group",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "slot_1": "sp27-83",
+      "slot_1_name": "The Law Society",
+      "slot_2": "sp27-84",
+      "slot_2_name": "Victorian Society",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "slot_1": "sp27-85",
+      "slot_1_name": "Welsh Government (Ministerial correspondence)",
+      "slot_2": "sp27-86",
+      "slot_2_name": "Wildlife Trust of South and West Wales",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "slot_1": "SP27-87",
+      "slot_1_name": "Bodleian Libraries (Marconi Archives)",
+      "slot_2": "SP27-88",
+      "slot_2_name": "West Sussex History Centre (Earls of Pembroke papers)",
+      "outputs": [
+        "current-holder check",
+        "former-holder/creator/successor check",
+        "retention and transfer trail",
+        "public web/catalogue scan",
+        "QID and lawful access route",
+        "preservation-email scope"
+      ]
+    }
+  ],
+  "institutions": [
+    {
+      "id": "sp27-01",
+      "name": "Vale of Glamorgan Council",
+      "type": "Local authority / EIR, FOI, SAR, complaints",
+      "focus": "Planning and land charges; 1958 committee minutes; 1988 Cadw/heritage handling; 00210772 internal review; 00211483/84 and 00211557/00211721; VG41; Church View Close; records across predecessor authorities."
+    },
+    {
+      "id": "sp27-02",
+      "name": "Dŵr Cymru Welsh Water",
+      "type": "Water utility / EIR and voluntary records",
+      "focus": "Historic water supply, mains, service connections, plans, works, property/customer records, archive transfers and the 2026 not-held position."
+    },
+    {
+      "id": "sp27-03",
+      "name": "Llandough Community Council",
+      "type": "Community council / FOI, EIR, SAR and governance",
+      "focus": "VG41 village green, minutes, planning representations, land maintenance, commemorative tree, 1958 council records, s.12 refusal and internal review."
+    },
+    {
+      "id": "sp27-04",
+      "name": "South Wales Police",
+      "type": "Police force / FOI, SAR, complaints",
+      "focus": "1988 eviction and demolition, incident logs, operational records, retention/destruction, 719/26, 1188/26, 1189/26, 1264/26 and SAR material."
+    },
+    {
+      "id": "sp27-05",
+      "name": "HM Land Registry",
+      "type": "Land registration authority / FOI, EIR, SAR, complaints",
+      "focus": "WA231076, WA240304, N610CGV, Z084NQV, D260928, F261029/F261030, first registration, 1987 amalgamation, title-file audit trails and complaint routes."
+    },
+    {
+      "id": "sp27-06",
+      "name": "Wales Office",
+      "type": "UK government department / FOI",
+      "focus": "26FOI 103, IR/26/16, land ownership and historic farm records, transfers and correspondence with Welsh Government."
+    },
+    {
+      "id": "sp27-07",
+      "name": "Prime Minister's Office",
+      "type": "Central government / FOI and WDTK verification",
+      "focus": "2025 WhatDoTheyKnow request: establish whether transmitted, response status, referral or transfer, and any follow-up record."
+    },
+    {
+      "id": "sp27-08",
+      "name": "The National Archives",
+      "type": "National archive / FOI, internal review, research enquiries",
+      "focus": "CAS references, closed court records, 1955 possession proceedings, 1988–89 court records, transfer schedules, J 88/21, J 87/147, ASSI 78/3–4 and custody."
+    },
+    {
+      "id": "sp27-09",
+      "name": "Amgueddfa Cymru — Museum Wales",
+      "type": "National museum / FOI, EIR, complaints",
+      "focus": "FOI 2026-020/024/032/036; c.1880 medieval ironwork; Cardiff Castle furniture; search schedules, scope decisions, attachments and outstanding item 7."
+    },
+    {
+      "id": "sp27-10",
+      "name": "BP (Archive / BP plc)",
+      "type": "Private company / voluntary records and archive enquiries",
+      "focus": "Corporate records, land acquisition, Western Ground Rents, litigation files, instructions, surveys, title papers and archival custody."
+    },
+    {
+      "id": "sp27-11",
+      "name": "Cadw and Welsh Government (incl. PEDW)",
+      "type": "Welsh Government / FOI, EIR, complaints, records transfer",
+      "focus": "1988 listing assessment, 29 July 1988 photographs, inspectorate records, complaints #628635887 / TO/HF/05677/26, planning and PEDW records."
+    },
+    {
+      "id": "sp27-12",
+      "name": "Cardiff / Vale Register Office",
+      "type": "Local registration services / records access",
+      "focus": "Civil registration records, indexes, certificate routes and lawful access for Mary Doreen Williams and William Buckler records."
+    },
+    {
+      "id": "sp27-13",
+      "name": "Cardiff and Vale University Health Board",
+      "type": "NHS body / deceased records access, FOI",
+      "focus": "Deceased health-record access routes, retention schedules, transfer/custody and distinction between personal records and FOI material."
+    },
+    {
+      "id": "sp27-14",
+      "name": "Cotswold Archaeology",
+      "type": "Archaeological contractor / voluntary records request",
+      "focus": "Archaeological project files, field notes, plans, reports, archive deposition and the provenance of records concerning Llandough."
+    },
+    {
+      "id": "sp27-15",
+      "name": "Crown Prosecution Service",
+      "type": "Prosecuting authority / FOI, SAR, internal review",
+      "focus": "FOI 14786, search scope, nomenclature, retention records, 1988–89 prosecution-related records and review outcome."
+    },
+    {
+      "id": "sp27-16",
+      "name": "Glamorgan Archives (Cardiff Council)",
+      "type": "Local authority archive / access enquiries and FOI",
+      "focus": "DBDT/79/1 correction; DBDT/123/7; Bute, Mountjoy and WGR records; 1958 planning minutes; accession, transfer and catalogue provenance."
+    },
+    {
+      "id": "sp27-17",
+      "name": "Heneb (formerly GGAT) — HER",
+      "type": "Welsh archaeological trust / records and EIR enquiries",
+      "focus": "1983 warehouse fire, 1988 source file, Roman villa and medieval house finds, HER entries, archive custody, loss/destruction and later disclosure."
+    },
+    {
+      "id": "sp27-18",
+      "name": "House of Commons PACAC",
+      "type": "Parliamentary committee / public correspondence",
+      "focus": "Potential parliamentary scrutiny routes, committee remit, prior submissions, evidence requirements and whether an inquiry mechanism is available."
+    },
+    {
+      "id": "sp27-19",
+      "name": "ITV Archive",
+      "type": "Private broadcaster / archive and data enquiries",
+      "focus": "1988 footage, broadcast status, raw footage, edit history, custody, disclosure decisions, pregnancy/three toddlers omission and associated production records."
+    },
+    {
+      "id": "sp27-20",
+      "name": "Independent Complaints Reviewer (HMLR)",
+      "type": "Independent reviewer / complaint process",
+      "focus": "ICR/090/26, first-registration file, 1987 amalgamation, complaint scope, stage history, records of decision and review findings."
+    },
+    {
+      "id": "sp27-21",
+      "name": "Information Commissioner's Office",
+      "type": "Regulator / FOI and data protection complaints",
+      "focus": "s.50 FOIA, EIR reg 18, SAR/Art 77 routes, admissibility, prior complaints, case references and evidence needed for each separate complaint."
+    },
+    {
+      "id": "sp27-22",
+      "name": "Linklaters — archives",
+      "type": "Private law firm / voluntary archive enquiry",
+      "focus": "Potential predecessor firm records, conveyancing/litigation files, client file custody, retention and successor arrangements."
+    },
+    {
+      "id": "sp27-23",
+      "name": "Ministry of Defence",
+      "type": "UK government department / FOI, SAR, complaints",
+      "focus": "1988 events, service records, MOD correspondence, retention, neither-confirm-nor-deny positions, referral and search explanations."
+    },
+    {
+      "id": "sp27-24",
+      "name": "Ministry of Justice / HMCTS",
+      "type": "Government department / FOI, SAR, internal review",
+      "focus": "1987 proceedings, 1988–89 court files, 261029052, 260607013, 2026/25726, court record searches, transfer schedules and missing-PDF reconciliation."
+    },
+    {
+      "id": "sp27-25",
+      "name": "National Counter Terrorism Security Office",
+      "type": "Public body / records and jurisdiction check",
+      "focus": "Confirm remit, whether any relevant records are held, lawful route, transfer/custody and whether this enquiry was misdirected or should be closed."
+    },
+    {
+      "id": "sp27-26",
+      "name": "National Library of Wales",
+      "type": "National library / FOI, archive and collection enquiries",
+      "focus": "Bute X.6(12), 1610 Herbert survey S7, Cardiff MSS microfilm, ITV/HTV Report Wales holdings and archive catalogues."
+    },
+    {
+      "id": "sp27-27",
+      "name": "Northern Ireland Office",
+      "type": "UK government department / FOI",
+      "focus": "26FOI 135, Wales Office transfer/withdrawal trail, records ownership and any relevant historical files."
+    },
+    {
+      "id": "sp27-28",
+      "name": "Ordnance Survey",
+      "type": "Mapping authority / FOI and EIR",
+      "focus": "FOI-26-46, FOI-26-54, 1965–71 revision, consultation/notification, mapping source records, Red Fen/Cedfin and historical map provenance."
+    },
+    {
+      "id": "sp27-29",
+      "name": "Parliamentary and Health Service Ombudsman",
+      "type": "Ombudsman / referral and complaint",
+      "focus": "HM Land Registry complaint referral, MP referral requirements, scope, admissibility and distinction from ICR/ICO routes."
+    },
+    {
+      "id": "sp27-30",
+      "name": "Persimmon Homes",
+      "type": "Private developer / voluntary records and preservation",
+      "focus": "Church View Close development, acquisition chain, WA231076/WA240304, title deeds bundle, planning/archaeology and preservation correspondence."
+    },
+    {
+      "id": "sp27-31",
+      "name": "RCAHMW — National Monuments Record",
+      "type": "National heritage body / records and archive enquiries",
+      "focus": "1988 survey refs 13430/13431, site records, photographs, HER cross-references, archive custody and source provenance."
+    },
+    {
+      "id": "sp27-32",
+      "name": "Rhondda Cynon Taf Council",
+      "type": "Local authority / FOI, SAR, records access",
+      "focus": "Coroner's service and historic death/registration records; retention, transfer, access restrictions and correspondence about William and Mary."
+    },
+    {
+      "id": "sp27-33",
+      "name": "SRA / Law Society / Bar regulators",
+      "type": "Professional regulators / complaints and archive enquiries",
+      "focus": "Professional conduct or record-keeping routes only where evidence and jurisdiction exist; identify regulator, limitation and complaint standards."
+    },
+    {
+      "id": "sp27-34",
+      "name": "Senedd (Members and committees)",
+      "type": "Legislature / petitions, committee and public inquiry routes",
+      "focus": "Public inquiry proposal, petition admissibility, committee remit, evidence submission standards, prior correspondence and response tracking."
+    },
+    {
+      "id": "sp27-35",
+      "name": "Stephen Doughty MP",
+      "type": "MP / constituency and parliamentary representation",
+      "focus": "MP correspondence, requests for assistance, referrals, follow-up commitments and answers on HMLR and cross-body coordination."
+    },
+    {
+      "id": "sp27-36",
+      "name": "The Postal Museum",
+      "type": "Museum/archive / FOI and collection enquiry",
+      "focus": "FOI2026/00751, postal engineering records, Williams/Cardiff Post Office Engineering Department and Marconi/Lavernock material."
+    },
+    {
+      "id": "sp27-37",
+      "name": "Vale of Glamorgan MP (Kanishka Narayan; earlier Alun Cairns)",
+      "type": "MP offices / parliamentary representation",
+      "focus": "Referral history, constituent correspondence, commitments, casework handling and PHSO referral route."
+    },
+    {
+      "id": "sp27-38",
+      "name": "Vale of Glamorgan — councillors / scrutiny",
+      "type": "Elected members / complaints and scrutiny",
+      "focus": "Member correspondence, ward concerns, scrutiny routes, community meeting commitments and response/forwarding history."
+    },
+    {
+      "id": "sp27-39",
+      "name": "WhatDoTheyKnow (authority unidentified)",
+      "type": "FOI publication platform / request transmission verification",
+      "focus": "Identify the authority and request page, transmission state, public response, status history and any correspondence absent from Gmail."
+    },
+    {
+      "id": "sp27-40",
+      "name": "Coroner's Service (RCT Council)",
+      "type": "Coroner / local authority service; records-access and complaint routes",
+      "focus": "Coroner case records, inquest indexes, 1988–90 records, retention, transfer to RCT archives, access restrictions and the precise service responsible."
+    },
+    {
+      "id": "sp27-41",
+      "name": "Defra",
+      "type": "UK government department / FOI",
+      "focus": "Any records relevant to land, agricultural use, rural policy, grants, environmental designations or transfers concerning Llandough / Leckwith; confirm remit before further requests."
+    },
+    {
+      "id": "sp27-42",
+      "name": "Historic England",
+      "type": "National heritage body / FOI and archive enquiries",
+      "focus": "TOC-F02 later-found record; listing, designation, advice, correspondence, photographs, archive custody and the relationship with Cadw and predecessor bodies."
+    },
+    {
+      "id": "sp27-43",
+      "name": "Local Government Association / WLGA",
+      "type": "Representative bodies / voluntary enquiry",
+      "focus": "Guidance to councils on disputed land, historic records, common land, record retention and any record of Great House Farm / Tŷ Mawr."
+    },
+    {
+      "id": "sp27-44",
+      "name": "Mount Stuart (Bute archive)",
+      "type": "Private archive / voluntary records enquiry",
+      "focus": "Bute estate papers, leases, title deeds, correspondence, maps, estate plans, 1877 promise, 1939 agreement and transfers to successor holders."
+    },
+    {
+      "id": "sp27-45",
+      "name": "Public Services Ombudsman for Wales",
+      "type": "Welsh public-services ombudsman / complaint route",
+      "focus": "Jurisdiction, admissibility, local authority complaint completion, time limits, remedies and the relationship with council complaints and PSOW Wales routes."
+    },
+    {
+      "id": "sp27-46",
+      "name": "Transport for Wales",
+      "type": "Welsh public body / FOI and EIR",
+      "focus": "628912926, Llandough villa fire finds, transport/rail infrastructure records, land acquisition, archaeological watching briefs and any records transferred from predecessors."
+    },
+    {
+      "id": "sp27-47",
+      "name": "Valuation Office Agency / HMRC",
+      "type": "UK government department / FOI, SAR and records access",
+      "focus": "Rating and valuation records for Great House Farm / Tŷ Mawr, 1955–1995; property identifiers, predecessor records, retention, redaction and the basis for any not-held answer."
+    },
+    {
+      "id": "sp27-48",
+      "name": "Archaeology Data Service",
+      "type": "Research data repository / archive search",
+      "focus": "Deposited reports, project datasets, grey literature, metadata, archive deposition, data creators and links to the 1983 fire / Llandough archaeology record."
+    },
+    {
+      "id": "sp27-49",
+      "name": "Audit Wales",
+      "type": "Public audit body / FOI",
+      "focus": "Audit records, governance and audit correspondence relevant to the Vale of Glamorgan Council's handling of land, archive, planning or complaint records; establish remit and retention."
+    },
+    {
+      "id": "sp27-50",
+      "name": "Church of England archives (Lambeth Palace Library)",
+      "type": "Church archive / voluntary research enquiry",
+      "focus": "Diocesan and parish records, ecclesiastical property, church/parish boundaries, clergy correspondence, school/church lands and relevant Bute/estate papers."
+    },
+    {
+      "id": "sp27-51",
+      "name": "Government Legal Department (Bona Vacantia)",
+      "type": "Government legal department / FOI and records enquiry",
+      "focus": "FOIR26#25631/1, bona vacantia records, estate/ownership referrals, search scope, transfer, and any connection to historical property records."
+    },
+    {
+      "id": "sp27-52",
+      "name": "BT Archives",
+      "type": "Private corporate archive / voluntary records enquiry",
+      "focus": "Telephone/telegraph infrastructure, service plans, engineering records, exchanges, land rights, wayleaves and any relevant 1980s/1990s site records."
+    },
+    {
+      "id": "sp27-53",
+      "name": "Blake Morgan LLP",
+      "type": "Private law firm / voluntary records enquiry",
+      "focus": "File not held response; establish whether predecessor firms, client-file transfers, retention schedules or successor custodians hold relevant BP/Buckler litigation or conveyancing records."
+    },
+    {
+      "id": "sp27-54",
+      "name": "Natural England",
+      "type": "Government agency / FOI and EIR",
+      "focus": "Confirm whether any environmental, land, habitat, landscape or designation records relate to the wider Llandough / Leckwith area; if not, record jurisdictional and search basis."
+    },
+    {
+      "id": "sp27-55",
+      "name": "Department for Culture, Media and Sport",
+      "type": "UK government department / FOI and policy records",
+      "focus": "FOI2026/06174; heritage policy, grant and oversight records; confirm statutory remit, transfer and departmental predecessor/successor files."
+    },
+    {
+      "id": "sp27-56",
+      "name": "Arts Council England",
+      "type": "Public body / FOI and archive enquiry",
+      "focus": "Grant and funding records, museum/heritage/community programme support, collection stewardship and any relevant correspondence; confirm scope and search result."
+    },
+    {
+      "id": "sp27-57",
+      "name": "British Geological Survey",
+      "type": "Public research body / records and map enquiry",
+      "focus": "Geological, quarry, mapping and mineral survey records for Leckwith/Llandough; maps, borehole records, archive deposits and grid references."
+    },
+    {
+      "id": "sp27-58",
+      "name": "Cambridge University Collection of Aerial Photography (CUCAP)",
+      "type": "University archive / collection enquiry",
+      "focus": "Aerial photographs of Llandough/Leckwith, image dates, flight runs, catalogue metadata, licensing and archive rights."
+    },
+    {
+      "id": "sp27-59",
+      "name": "Capital Law",
+      "type": "Private law firm / voluntary records enquiry",
+      "focus": "Predecessor and successor firm records, client-file custody, retention and any historical land or litigation file; no FOIA assumption."
+    },
+    {
+      "id": "sp27-60",
+      "name": "Cardiff Central Library",
+      "type": "Public library / local studies archive",
+      "focus": "Local studies collections, maps, photographs, newspapers, directories, microfilm, catalogue and digitisation holdings."
+    },
+    {
+      "id": "sp27-61",
+      "name": "Cardiff Council",
+      "type": "Local authority / FOI, EIR and archives",
+      "focus": "Planning, land, highways, parks, common land, schools, predecessor-authority records, archives and transfer logs."
+    },
+    {
+      "id": "sp27-62",
+      "name": "Chambers Wales South East Wales",
+      "type": "Professional directory / archive enquiry",
+      "focus": "Barrister and counsel directory records, historic appointments and professional archive route; confirm relevance and lawful access."
+    },
+    {
+      "id": "sp27-63",
+      "name": "Companies House",
+      "type": "UK government registrar / corporate records",
+      "focus": "Corporate registration, officers, name changes, charges and filings for BP Properties Ltd, Western Ground Rents, Mountjoy and related entities."
+    },
+    {
+      "id": "sp27-64",
+      "name": "Darwin Gray",
+      "type": "Private law firm / voluntary records enquiry",
+      "focus": "Predecessor/successor firm records, client-file custody, retention and any historical land, conveyancing or litigation file."
+    },
+    {
+      "id": "sp27-65",
+      "name": "FSB Wales (Federation of Small Businesses)",
+      "type": "Representative body / voluntary enquiry",
+      "focus": "Business representation records, policy guidance and correspondence on local land/property issues if relevant."
+    },
+    {
+      "id": "sp27-66",
+      "name": "Forest of Cardiff (registered charity)",
+      "type": "Charity / voluntary records enquiry",
+      "focus": "Woodland management, leases, grants, management agreements, woodland mapping, community rights and records transfer."
+    },
+    {
+      "id": "sp27-67",
+      "name": "Glamorgan Federation of Women's Institutes",
+      "type": "Community organisation / archive enquiry",
+      "focus": "Local history records, meeting minutes, community submissions, correspondence and archival holdings concerning Llandough/Leckwith."
+    },
+    {
+      "id": "sp27-68",
+      "name": "Health and Safety Executive",
+      "type": "Regulator / FOI and records enquiry",
+      "focus": "HSE reference 2026/224580; demolition notifications, asbestos/health/safety records, inspection/incident logs, retention and search scope."
+    },
+    {
+      "id": "sp27-69",
+      "name": "Historic Buildings & Places",
+      "type": "Heritage charity / archive enquiry",
+      "focus": "Heritage advocacy archive, casework, surveys, photographs and correspondence concerning Great House Farm/Tŷ Mawr or related buildings."
+    },
+    {
+      "id": "sp27-70",
+      "name": "Hugh James (successor to John Loosemore & Co.)",
+      "type": "Private law firm / voluntary records enquiry",
+      "focus": "Successor-firm custody, client-file transfer, retention schedules and any predecessor John Loosemore & Co. file index."
+    },
+    {
+      "id": "sp27-71",
+      "name": "Loosemores (successor to John Loosemore & Co.)",
+      "type": "Private law firm / voluntary records enquiry",
+      "focus": "Separate successor-firm custody, client-file transfer, retention schedules and any predecessor John Loosemore & Co. file index."
+    },
+    {
+      "id": "sp27-72",
+      "name": "Mid and West Wales Fire and Rescue Service",
+      "type": "Fire and rescue service / jurisdiction and records check",
+      "focus": "Confirm geographic and temporal jurisdiction for the 1983 archaeological warehouse fire; check incident logs, transfers and any referral to the correct service."
+    },
+    {
+      "id": "sp27-73",
+      "name": "Modern Records Centre (University of Warwick)",
+      "type": "University archive / collection enquiry",
+      "focus": "Trade union, industry and corporate collections; records search, catalogue, accession history and deposited papers."
+    },
+    {
+      "id": "sp27-74",
+      "name": "National Collection of Aerial Photography (Historic Environment Scotland)",
+      "type": "National archive / aerial imagery enquiry",
+      "focus": "Aerial imagery, flight runs, coverage, metadata, licensing and image provenance for Llandough and Leckwith."
+    },
+    {
+      "id": "sp27-75",
+      "name": "Natural Resources Wales",
+      "type": "Welsh public body / EIR and records enquiry",
+      "focus": "Cwm Cydfin SSSI, woodland title WA735527 and Leckwith Woods lease records; designated sites, ecology, land agreements and record custody."
+    },
+    {
+      "id": "sp27-76",
+      "name": "Network Rail",
+      "type": "Rail infrastructure body / FOI and records enquiry",
+      "focus": "Railway infrastructure, land acquisitions, wayleaves, engineering plans, historic boundaries, archaeology and predecessor records."
+    },
+    {
+      "id": "sp27-77",
+      "name": "Open Spaces Society",
+      "type": "Membership charity / records and guidance enquiry",
+      "focus": "Common land and public rights, VG41, village green, Leckwith Common, estover and historic common-rights records/guidance."
+    },
+    {
+      "id": "sp27-78",
+      "name": "RICS (Royal Institution of Chartered Surveyors)",
+      "type": "Professional body / standards and archive enquiry",
+      "focus": "Professional guidance and records concerning valuation, survey, boundaries, land registration and any relevant standards or complaint route."
+    },
+    {
+      "id": "sp27-79",
+      "name": "SEWBReC (South East Wales Biodiversity Records Centre)",
+      "type": "Biodiversity records centre / EIR and archive enquiry",
+      "focus": "Biodiversity records, site designations, survey data, ecological records, source provenance and metadata for Cwm Cydfin/Leckwith."
+    },
+    {
+      "id": "sp27-80",
+      "name": "SPAB (Society for the Protection of Ancient Buildings)",
+      "type": "Heritage charity / archive enquiry",
+      "focus": "Historic-building conservation correspondence, case files, surveys, photographs, advisory records and archive holdings."
+    },
+    {
+      "id": "sp27-81",
+      "name": "SFO",
+      "type": "UK agency / jurisdiction and records check",
+      "focus": "Confirm jurisdiction and whether any relevant records or referrals exist; use a neutral records enquiry and do not infer wrongdoing."
+    },
+    {
+      "id": "sp27-82",
+      "name": "The Georgian Group",
+      "type": "Heritage charity / archive enquiry",
+      "focus": "Heritage advice, casework, surveys and correspondence concerning Great House Farm/Tŷ Mawr or related buildings."
+    },
+    {
+      "id": "sp27-83",
+      "name": "The Law Society",
+      "type": "Professional body / regulatory and archive enquiry",
+      "focus": "Professional regulation, predecessor firm information, archive custody, jurisdiction and limitation; distinguish its role from the SRA and Bar regulators."
+    },
+    {
+      "id": "sp27-84",
+      "name": "Victorian Society",
+      "type": "Heritage charity / archive enquiry",
+      "focus": "Heritage advocacy, casework, archive holdings, photographs, surveys and correspondence about Llandough buildings."
+    },
+    {
+      "id": "sp27-85",
+      "name": "Welsh Government (Ministerial correspondence)",
+      "type": "Welsh Government / ministerial correspondence and complaint route",
+      "focus": "Ministerial correspondence and transfer trail, distinct from Cadw FOI; policy, complaint correspondence and ministerial referral records."
+    },
+    {
+      "id": "sp27-86",
+      "name": "Wildlife Trust of South and West Wales",
+      "type": "Charity / voluntary records and EIR enquiry",
+      "focus": "Nature reserve, woodland, ecological surveys, land management, leases, common rights and records for Leckwith/Llandough."
+    },
+    {
+      "id": "SP27-87",
+      "name": "Bodleian Libraries (Marconi Archives)",
+      "type": "University archive / voluntary collection enquiry",
+      "focus": "George Kemp's diaries and Marconi Archives records for the May 1897 Lavernock trials; establish where Marconi's assistants and Post Office staff lodged, identify the Cardiff engineering-department Mr Williams and keep him distinct from any Williams associated with Great House."
+    },
+    {
+      "id": "SP27-88",
+      "name": "West Sussex History Centre (Earls of Pembroke papers)",
+      "type": "County archive / voluntary records enquiry",
+      "focus": "Earls of Pembroke papers, WSHC 2057; locate relevant estate papers, leases, manorial records, rentals and correspondence that may independently test the 1667/Vaughan and Bute acquisition questions."
+    }
+  ],
+  "executive_approval": {
+    "approved_date": "2026-12-25",
+    "approval_scope": [
+      "PRINCE2 2027 programme baseline",
+      "56 existing HubSpot task due-date reallocations",
+      "publication of the Project Office programme page after static validation"
+    ],
+    "constraints": [
+      "Maximum five scheduled actions per day; statutory deadlines take precedence.",
+      "No more than two new statutory requests per day.",
+      "Zero-spend baseline; no paid copies, visits, reproduction, purchases or bookings without separate approval.",
+      "External correspondence remains subject to the existing Hive exact-version review and send-authority gate.",
+      "Preserve the 8 June 2027 direct-contact restriction for Cadw, Welsh Government and RPW.",
+      "No automatic allegations; all findings source-graded and alternatives tested."
+    ],
+    "hubspot_task_reallocations": 56
+  },
+  "hubspot_calendar_reallocation": {
+    "description": "56 existing HubSpot task due dates reallocated following Executive approval. Private task identifiers, recipient-level details and statuses remain in HubSpot and are not exposed in this public page.",
+    "reallocated_task_count": 56,
+    "daily_workload": [
+      {
+        "date": "2027-01-05",
+        "actions": 1
+      },
+      {
+        "date": "2027-01-06",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-13",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-14",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-15",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-18",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-19",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-20",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-21",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-22",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-25",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-26",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-27",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-28",
+        "actions": 2
+      },
+      {
+        "date": "2027-01-29",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-01",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-02",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-03",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-04",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-05",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-08",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-09",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-10",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-11",
+        "actions": 1
+      },
+      {
+        "date": "2027-02-12",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-15",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-16",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-17",
+        "actions": 2
+      },
+      {
+        "date": "2027-02-18",
+        "actions": 2
+      }
+    ],
+    "workload_rule": "Two scheduled research/custody actions plus up to three statutory deadline, response-analysis or escalation actions per day. Statutory and tribunal deadlines take priority. No day may exceed five actions."
+  }
+}

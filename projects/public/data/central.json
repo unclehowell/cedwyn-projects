@@ -10,8 +10,8 @@
   "status",
   "page"
  ],
- "synced_utc": "2026-12-22T21:36:30Z",
- "count": 85,
+ "synced_utc": "2026-12-25T11:41:05Z",
+ "count": 87,
  "not_in_central": [],
  "items": {
   "EV-0001": {
@@ -20,6 +20,24 @@
    "title": "Reference to Cwm-Cedwyn in Llandough Boundary Records (1392)",
    "date_display": "1392",
    "date_sort": "1392-00-00",
+   "status": "PENDING",
+   "page": null
+  },
+  "EV-0002": {
+   "id": "EV-0002",
+   "kind": "evidence",
+   "title": "Sir George Herbert grants Vaughan a 1,000-year lease of Cydwin",
+   "date_display": "1547",
+   "date_sort": "1547-00-00",
+   "status": "PENDING",
+   "page": null
+  },
+  "EV-0003": {
+   "id": "EV-0003",
+   "kind": "evidence",
+   "title": "Bute Estate Records (1552–1824) Naming Holding as Cedfin/Cydfin/Ken fin Farm or Ty Mawr Farm",
+   "date_display": "1552–1824",
+   "date_sort": "1552-00-00",
    "status": "PENDING",
    "page": null
   },

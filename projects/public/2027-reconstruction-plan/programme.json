@@ -3,7 +3,7 @@
   "programme_id": "GHF-2027-RECON",
   "title": "Great House Farm / Tŷ Mawr — 2027 Forensic Reconstruction, Records Recovery and Dual-World Programme",
   "baseline_date": "2026-12-25",
-  "status": "PROPOSED_BASELINE_FOR_EXECUTIVE_APPROVAL",
+  "status": "APPROVED_BASELINE_2026-12-25",
   "method": "PRINCE2 7 tailored: continued business justification, learn from experience, defined roles, manage by stages, manage by exception, focus on products, tailor to the project.",
   "objectives": [
     "Reconstruct the documented history of Great House Farm / Tŷ Mawr, its occupants, family, estate, parcels, rights, buildings, landscape and eventual redevelopment.",
@@ -1654,5 +1654,363 @@
       "type": "County archive / voluntary records enquiry",
       "focus": "Earls of Pembroke papers, WSHC 2057; locate relevant estate papers, leases, manorial records, rentals and correspondence that may independently test the 1667/Vaughan and Bute acquisition questions."
     }
-  ]
+  ],
+  "executive_approval": {
+    "approved_date": "2026-12-25",
+    "approval_scope": [
+      "PRINCE2 2027 programme baseline",
+      "56 existing HubSpot task due-date reallocations",
+      "publication of the Project Office programme page after static validation"
+    ],
+    "constraints": [
+      "Maximum five scheduled actions per day; statutory deadlines take precedence.",
+      "No more than two new statutory requests per day.",
+      "Zero-spend baseline; no paid copies, visits, reproduction, purchases or bookings without separate approval.",
+      "External correspondence remains subject to the existing Hive exact-version review and send-authority gate.",
+      "Preserve the 8 June 2027 direct-contact restriction for Cadw, Welsh Government and RPW.",
+      "No automatic allegations; all findings source-graded and alternatives tested."
+    ],
+    "hubspot_task_reallocations": 56
+  },
+  "hubspot_calendar_reallocation": {
+    "description": "56 existing task due dates reallocated following Executive approval. Task subjects and statuses retained; statutory deadlines remain controlling.",
+    "entries": [
+      {
+        "task_id": 524333869265,
+        "subject": "[PARKED — NO TRIGGER EVENT; REOPEN ONLY ON VERIFIED ACTOR + OPERATIVE CAUSATION] P2-F-03",
+        "due_at_utc": "2027-01-06T15:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562840659158,
+        "subject": "[Disclosure plan] 2027-01-12 | Modern Records Centre Warwick",
+        "due_at_utc": "2027-02-02T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562934611182,
+        "subject": "[Disclosure plan] 2027-01-12 | Coal Authority / Mining Remediation",
+        "due_at_utc": "2027-01-20T09:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562781462726,
+        "subject": "[GATE 0/10 TURN: Tab] SAR/FOI names wave 1 — HM Land Registry",
+        "due_at_utc": "2027-02-12T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 563528117472,
+        "subject": "DRAFT EMAIL GATE 0/10 glamro@cardiff.gov.uk amalgamated 24 Dec 2026",
+        "due_at_utc": "2027-02-17T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562957479139,
+        "subject": "[Disclosure plan] 2027-01-12 | Open Spaces Society",
+        "due_at_utc": "2027-02-03T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840813775,
+        "subject": "[Disclosure plan] 2027-01-12 | Counter Terrorism Policing NaCTSO",
+        "due_at_utc": "2027-01-21T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840492235,
+        "subject": "[Disclosure plan] 2027-01-12 | Cardiff Story Museum",
+        "due_at_utc": "2027-01-18T14:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562957414620,
+        "subject": "[Disclosure plan] 2027-01-12 | SRA",
+        "due_at_utc": "2027-02-10T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840749259,
+        "subject": "[Disclosure plan] 2027-01-12 | Wales and West Utilities",
+        "due_at_utc": "2027-02-11T09:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562616058092,
+        "subject": "[GATE 0/10 TURN: Tab] SAR/FOI names wave 1 — Vale of Glamorgan Council",
+        "due_at_utc": "2027-02-15T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562957597913,
+        "subject": "[Disclosure plan] 2027-01-12 | Judicial Appointments and Conduct Ombudsman",
+        "due_at_utc": "2027-01-28T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840660176,
+        "subject": "[Disclosure plan] 2027-01-12 | HM Land Registry ICR / Ombudsman",
+        "due_at_utc": "2027-01-27T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562957413595,
+        "subject": "[Disclosure plan] 2027-01-12 | Parliamentary Archives",
+        "due_at_utc": "2027-02-03T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840845522,
+        "subject": "[Disclosure plan] 2027-01-12 | City of London Police / Report Fraud",
+        "due_at_utc": "2027-01-19T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562957479125,
+        "subject": "[Disclosure plan] 2027-01-12 | Serious Fraud Office",
+        "due_at_utc": "2027-02-09T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562823178457,
+        "subject": "[Disclosure plan] 2027-01-12 | ALGAO Cymru",
+        "due_at_utc": "2027-01-13T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840717518,
+        "subject": "[Disclosure plan] 2027-01-12 | Darwin Gray",
+        "due_at_utc": "2027-01-22T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562957083869,
+        "subject": "[Disclosure plan] 2027-01-12 | Forest of Cardiff",
+        "due_at_utc": "2027-01-26T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562953623795,
+        "subject": "[Disclosure plan] 2027-01-12 | Coutts (NatWest)",
+        "due_at_utc": "2027-01-21T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562782187714,
+        "subject": "[GATE 0/10 TURN: Tab] SAR/FOI names wave 1 — South Wales Police",
+        "due_at_utc": "2027-02-15T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840978619,
+        "subject": "[Disclosure plan] 2027-01-12 | Bar Standards Board",
+        "due_at_utc": "2027-01-14T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840660160,
+        "subject": "[Disclosure plan] 2027-01-12 | Royal Mail",
+        "due_at_utc": "2027-02-08T09:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562840628418,
+        "subject": "[Disclosure plan] 2027-01-12 | Charity Commission",
+        "due_at_utc": "2027-01-19T09:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562821376197,
+        "subject": "[Disclosure plan] 2027-01-12 | BFI / British Pathe",
+        "due_at_utc": "2027-01-15T14:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562957798599,
+        "subject": "[Disclosure plan] 2027-01-12 | PHSO",
+        "due_at_utc": "2027-02-04T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562957540547,
+        "subject": "[Disclosure plan] 2027-01-12 | Estates Gazette",
+        "due_at_utc": "2027-01-25T14:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562957382846,
+        "subject": "[Disclosure plan] 2027-01-12 | Post Office Ltd",
+        "due_at_utc": "2027-02-05T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562838092007,
+        "subject": "[Disclosure plan] 2027-01-12 | SPAB",
+        "due_at_utc": "2027-02-10T09:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562912307441,
+        "subject": "[Disclosure plan] 2027-01-12 | Law Society",
+        "due_at_utc": "2027-01-29T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562957317312,
+        "subject": "[Disclosure plan] 2027-01-12 | Hudson Sandler",
+        "due_at_utc": "2027-01-28T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562957672635,
+        "subject": "[Disclosure plan] 2027-01-12 | RIBA",
+        "due_at_utc": "2027-02-05T14:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562821374194,
+        "subject": "[Disclosure plan] 2027-01-12 | Falcon Chambers",
+        "due_at_utc": "2027-01-26T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562821374199,
+        "subject": "[Disclosure plan] 2027-01-12 | Council for British Archaeology",
+        "due_at_utc": "2027-01-20T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562776739023,
+        "subject": "[Disclosure plan] 2027-01-12 | Davies Contractors",
+        "due_at_utc": "2027-01-25T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562827617485,
+        "subject": "[Disclosure plan] 2027-01-12 | South Western Brick and Tile / Cardiff Corporation deed 1961",
+        "due_at_utc": "2027-02-09T14:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 563506381001,
+        "subject": "GATE 0/10 DRAFT: 4-5 Gray's Inn Square triage reply — nothing sent",
+        "due_at_utc": "2027-02-17T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 563348497619,
+        "subject": "GATE 0/10 DRAFT: Cornerstone Barristers pro bono review invitation (FTB referral) — nothing sent",
+        "due_at_utc": "2027-02-18T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 556327854328,
+        "subject": "[HIVE REVIEW REQUIRED — DO NOT SEND] [#2027 DRAFT] EV-2060 Dŵr Cymru Welsh Water — new EIR: Western Sewer and pumping-station site (1904–05 Bute conveyance)",
+        "due_at_utc": "2027-01-06T09:00:00Z",
+        "status_at_approval": "IN_PROGRESS"
+      },
+      {
+        "task_id": 562936362215,
+        "subject": "[Disclosure plan] 2027-01-12 | Angus Library",
+        "due_at_utc": "2027-01-13T14:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 563365425359,
+        "subject": "GATE 0/10 DRAFT: Landmark Chambers pro bono review invitation (FTB referral) — nothing sent",
+        "due_at_utc": "2027-02-18T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562618873030,
+        "subject": "[Disclosure schedule] 2027-01-04 | Network Rail - IR trigger if FOI202603143 missed 31 Dec",
+        "due_at_utc": "2027-01-05T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562809723111,
+        "subject": "[Disclosure plan] 2027-01-12 | Local Government Data Unit Wales",
+        "due_at_utc": "2027-02-01T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562929193152,
+        "subject": "[Disclosure plan] 2027-01-12 | BBC",
+        "due_at_utc": "2027-01-15T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562931793132,
+        "subject": "[Disclosure plan] 2027-01-12 | CUCAP",
+        "due_at_utc": "2027-01-22T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 556338177263,
+        "subject": "[HIVE REVIEW REQUIRED — DO NOT SEND] [#2027 DRAFT] EV-2061 Cardiff Council — new EIR: 23 Feb 1905 Bute–Cardiff Corporation conveyance (Western Sewer site and easements)",
+        "due_at_utc": "2027-02-16T14:00:00Z",
+        "status_at_approval": "IN_PROGRESS"
+      },
+      {
+        "task_id": 562840976628,
+        "subject": "[Disclosure plan] 2027-01-12 | Landmark Chambers",
+        "due_at_utc": "2027-01-29T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562833191127,
+        "subject": "[Disclosure plan] 2027-01-12 | Senedd / MSs",
+        "due_at_utc": "2027-02-08T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562615337167,
+        "subject": "[GATE 0/10 TURN: Tab] SAR/FOI names wave 1 — Companies House + GLD/DBT",
+        "due_at_utc": "2027-02-12T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562908495095,
+        "subject": "[GATE 0/10][TURN: Muse v0.1.0] Nine PBS St Louis archive enquiry — BP South Wales/Britain 1984/1988, preservation",
+        "due_at_utc": "2027-02-16T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840683753,
+        "subject": "[Disclosure plan] 2027-01-12 | National Federation of Demolition Contractors",
+        "due_at_utc": "2027-02-02T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840462571,
+        "subject": "[Disclosure plan] 2027-01-12 | Planning Inspectorate PEDW",
+        "due_at_utc": "2027-02-04T14:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562840977649,
+        "subject": "[Disclosure plan] 2027-01-12 | Aviva",
+        "due_at_utc": "2027-01-14T09:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562953623741,
+        "subject": "[Disclosure plan] 2027-01-12 | Historic Buildings and Places",
+        "due_at_utc": "2027-01-27T09:00:00Z",
+        "status_at_approval": "WAITING"
+      },
+      {
+        "task_id": 562840977648,
+        "subject": "[Disclosure plan] 2027-01-12 | Capital Law",
+        "due_at_utc": "2027-01-18T09:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      },
+      {
+        "task_id": 562840883438,
+        "subject": "[Disclosure plan] 2027-01-12 | Media Wales",
+        "due_at_utc": "2027-02-01T14:00:00Z",
+        "status_at_approval": "NOT_STARTED"
+      }
+    ]
+  }
 }

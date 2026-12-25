@@ -37,7 +37,7 @@
       {
         "date": "1667",
         "event": "Family occupation is the reported starting point to test against primary sources; do not present it as proven until the source chain is established.",
-        "status": "FAMILY ACCOUNT / UNRESOLVED"
+        "status": "REPORTED OCCUPATION / UNRESOLVED"
       },
       {
         "date": "1701",
@@ -132,7 +132,7 @@
     "statuses": [
       "VERIFIED",
       "REPORTED BY ANOTHER AGENT",
-      "FAMILY ACCOUNT",
+      "REPORTED OCCUPATION",
       "INFERENCE",
       "CANDIDATE",
       "UNRESOLVED",
@@ -141,7 +141,7 @@
     "rules": [
       "Preserve original bytes/image/document before transcription or interpretation.",
       "Record creator, date, title, reference, location, custody, acquisition/transfer history, version, pages, image/scan details, checksum when available and rights.",
-      "Separate original source facts, family testimony, secondary reporting, transcription and project interpretation.",
+      "Separate original source facts, oral history account, secondary reporting, transcription and project interpretation.",
       "Record supporting and contrary sources and alternative explanations; do not silently overwrite earlier versions.",
       "Every 3D component/event must point to one or more source IDs and carry a confidence label; illustrative geometry must be labelled.",
       "Do not merge similarly named people, properties, parcels or legal entities without independent identity evidence.",

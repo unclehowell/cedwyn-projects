@@ -378,51 +378,88 @@
     }
   ],
   "ico_recalibration": {
-    "rule": "ICO's current published planning expectation is six weeks after a final FOI/EIR response or last substantive contact, not the three-month date shown in older H-rows. This is not a statutory six-week limitation period. No-response cases and missed internal reviews are assessed separately after follow-up.",
+    "rule": "The ICO's six-week expectation is a case-handling expectation for FOI/EIR complaints after an actual final response or last substantive contact. It is not a statutory limitation period. It does not run from a missed response deadline or merely from the date an internal review was due. For no-response cases, follow up, establish the continuing failure and use the applicable no-response complaint route. Data-protection/SAR complaints are separate and are not governed by this FOI/EIR six-week expectation.",
     "six_week_targets": [
       {
-        "source": "H-61 National Archives internal review response 18 Nov 2026",
-        "target": "2026-12-30"
+        "source": "H-57 Llandough Community Council FOI/EIR internal review outcome dated 10 Nov 2026",
+        "target": "2026-12-22",
+        "condition": "Only if this was an actual final response; immediately check whether an ICO complaint was already lodged or remains admissible."
       },
       {
-        "source": "H-62 HM Land Registry SAR answer 20 Nov 2026",
-        "target": "2027-01-01 (bank holiday; verify actual service and next working-day handling)"
+        "source": "H-57 Llandough Community Council narrowed FOI/EIR response dated 17 Nov 2026",
+        "target": "2026-12-29",
+        "condition": "Only if this was an actual final response or last substantive contact."
       },
       {
-        "source": "H-63 RCAHMW refusal 7 Dec 2026",
-        "target": "2027-01-18"
+        "source": "H-61 National Archives internal review response dated 18 Nov 2026",
+        "target": "2026-12-30",
+        "condition": "Only if 18 Nov was the actual final response; urgently check status and any prior complaint."
       },
       {
-        "source": "H-64 HMRC item: response was due 9 Dec, but confirm actual final substantive contact; no-response route may apply",
-        "target": "Recalculate from verified last substantive contact"
+        "source": "H-63 RCAHMW RC26-0485 cost-limit refusal dated 7 Dec 2026",
+        "target": "2027-01-18",
+        "condition": "FOI/EIR complaint planning target from actual refusal."
       },
       {
-        "source": "H-65 Vale IRs with 11 Dec 2026 final date",
-        "target": "2027-01-22"
+        "source": "H-66 MOD FOI2026/30392 s12(2) refusal dated 15 Dec 2026",
+        "target": "2027-01-26",
+        "condition": "FOI/EIR target from actual refusal, subject to internal-review chronology."
       },
       {
-        "source": "H-66 MOD refusal 15 Dec 2026",
-        "target": "2027-01-26"
+        "source": "H-67 South Wales Police FOI 1040/26 internal-review outcome 1568/26 dated 17 Dec 2026",
+        "target": "2027-01-28",
+        "condition": "FOI/EIR target from actual final internal-review response."
       },
       {
-        "source": "H-67 SWP IR 1568/26 outcome 17 Dec 2026",
-        "target": "2027-01-28"
+        "source": "H-68 South Wales Police FOI 1524/26 response dated 18 Dec 2026",
+        "target": "2027-01-29",
+        "condition": "If response was final, calculate from the last substantive contact and reconcile any internal review."
       },
       {
-        "source": "H-68 SWP FOI 1524/26 response 18 Dec 2026",
-        "target": "2027-01-29"
+        "source": "H-69 Welsh Government/Cadw ATISN 26-0425 s14(1) refusal dated 18 Dec 2026",
+        "target": "2027-01-29",
+        "condition": "ICO route only while the 8 June 2027 direct-contact restriction remains in force."
       },
       {
-        "source": "H-69 Welsh Government/Cadw ATISN 26-0425 refusal 18 Dec 2026",
-        "target": "2027-01-29 (ICO route only)"
+        "source": "H-70 CPS FOI 14786 internal review",
+        "target": "2027-02-11",
+        "condition": "Only if a final review response was actually issued on 31 Dec 2026; if missed, follow the no-response route instead."
       },
       {
-        "source": "H-70 CPS FOI 14786 IR target 31 Dec 2026",
-        "target": "2027-02-11 if 31 Dec is the actual final substantive response"
+        "source": "H-71 Vale of Glamorgan Council internal reviews 00210772 and 00211463",
+        "target": "2027-02-11",
+        "condition": "Only if final review responses were actually issued on 31 Dec 2026; if missed, follow the no-response route instead."
       },
       {
-        "source": "H-71 Vale IR 00210772 / 00211463 date 31 Dec 2026",
-        "target": "2027-02-11 if 31 Dec is the actual final substantive response"
+        "source": "H-72 Vale of Glamorgan Council 2020/01590/HYB",
+        "target": "2027-03-01",
+        "condition": "Only if the 18 Jan 2027 response was an actual final response; recalculate from later substantive correspondence if any."
+      }
+    ],
+    "separate_cases": [
+      {
+        "source": "H-56 South Wales Police SAR refusal dated 4 Nov 2026",
+        "route": "Data-protection / SAR complaint route; do not apply the FOI/EIR six-week expectation. Verify the actual response and any follow-up."
+      },
+      {
+        "source": "H-57 Llandough Community Council SAR dated 13 Nov 2026",
+        "route": "Data-protection / SAR complaint route; separate from the FOI/EIR internal-review and narrowed-request targets."
+      },
+      {
+        "source": "H-62 HM Land Registry SAR answered 20 Nov 2026",
+        "route": "Data-protection / SAR complaint route; do not apply the FOI/EIR six-week expectation."
+      },
+      {
+        "source": "H-64 HMRC/VOA IR2026/126226 response was due 9 Dec 2026",
+        "route": "No-response / overdue internal-review route if no substantive answer; do not calculate six weeks from the due date."
+      },
+      {
+        "source": "H-65 Vale of Glamorgan Council IRs 00210772 and 00211463 missed 11 Dec 2026",
+        "route": "No-response / overdue internal-review route if no substantive answer; do not calculate six weeks from the missed due date."
+      },
+      {
+        "source": "H-70 CPS and H-71 Vale internal reviews due 31 Dec 2026",
+        "route": "If no actual final response by 31 Dec, chase and use the no-response route. Only if an actual final response is issued on that date would 11 Feb 2027 be a six-week planning target."
       }
     ]
   },

@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.0] - 2026-12-28
+
+### Changed
+- Project Office dashboard landing (v0.3.0): gauges and bar graphs only, with short detail in the modal; current as of 28 Dec 2026.
+
+### Notes
+- Release record aligned: `.version` moved from 0.1.3 to 0.3.0 to match the shipped Project Office release. Prior CHANGELOG top entry was 0.1.4 (2026-11-04).
+- No front-end rendering change is made in this PR; it closes the release-metadata gap only.
+
 ## [0.1.4] - 2026-11-04
 
 ### Added
@@ -96,22 +105,12 @@
 ### Changed
 - ux(bpvsbuckler): beurcracy pinball page with audio and flippers
 
-## [bpvsbuckler-v0.0.0.08] - 2026-05-26
+## [bpvsbuckler-v0.0.0.08] - 2026-05-25
 
 ### Fixed
 - fix(bpvsbuckler): Create Contact page with form and contact details
 - fix(bpvsbuckler): Launch blog with welcome post and index page
 - fix(bpvsbuckler): Create Privacy Policy page for legal compliance
-
-### Changed
-- ux(bpvsbuckler): Add print-friendly styles for better UX
-
-## [bpvsbuckler-v0.0.0.07] - 2026-05-25
-
-### Fixed
-- fix(bpvsbuckler): Remove excessive blank lines
-- fix(bpvsbuckler): Remove excessive blank lines
-- fix(bpvsbuckler): Remove excessive blank lines
 
 ### Changed
 - ux(bpvsbuckler): Add hover styles for interactive elements

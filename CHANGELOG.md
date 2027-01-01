@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.0] - 2026-12-28
+
+### Changed
+- Project Office dashboard landing (v0.3.0): gauges and bar graphs only, with short detail in the modal; current as of 28 Dec 2026.
+
+### Notes
+- Release record aligned: `.version` moved from 0.1.3 to 0.3.0 to match the shipped Project Office release. Prior CHANGELOG top entry was 0.1.4 (2026-11-04).
+- No front-end rendering change is made in this PR; it closes the release-metadata gap only.
+
 ## [0.1.4] - 2026-11-04
 
 ### Added
@@ -33,7 +42,7 @@
 
 ### Reviewed
 - Confirmed production output is `projects/public/`, the home page is the PID, and the checker has required-file/content gates.
-- No project statuses, milestones, completion claims or conditional P4 activation criteria were changed.
+- No project milestones, completion claims or conditional P4 activation criteria were changed.
 
 ## 2026-10-22 — Programme restructure: three active projects
 

@@ -1,5 +1,18 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- `sync-central` ownership: `.github/workflows/sync-central.yml` and `tools/sync_central.py` now read "Maintained by the Project Office; not assigned to Tab." (was "Sion's Tab agent").
+- `LICENSE` and `NOTICE` attribution now names the Project Office in place of "Sion's Tab agent".
+
+### Added
+- Project change rules (SOP) in `README.md` and new `agent.md`: changes by PR; update a pending PR for the same scope; no parallel PR or parallel preview deployment; Cloudflare preview shown to the owner before deploy; update `CHANGELOG.md`, `README.md` and `agent.md` in the same PR; re-release with semantic version +0.0.1 after merge; auto-merge only after 4 hours idle (any activity resets the timer); rollback path stated in each PR.
+
+### Notes
+- Draft PR only: not merged, not deployed. No version bump in this PR.
+- Preview blocker: Cloudflare Pages preview deployments are disabled for `bucklerfamily-projects` (`preview_deployments_disabled`), so no preview URL exists yet.
+
 ## [0.1.4] - 2026-11-04
 
 ### Added

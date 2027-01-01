@@ -5,7 +5,7 @@ derived cache: never edit it by hand; the central catalogue stays the single sou
 when a record it holds changed, and a run that can read fewer than half of the records leaves it as it was.
 The Project Office: the record IDs come from projects/public/**/*.html, projects/public/data/*.json, projects/public/estate/*.json, so a record
 cited there later is picked up on the next run with no hand-kept list. Run by .github/workflows/sync-central.yml every
-6 hours. — Sion's Tab agent"""
+6 hours. Maintained by the Project Office; not assigned to Tab."""
 import json, re, sys, time, datetime, pathlib, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = 'https://cedwyn.bucklerfamily.estate/api/catalogue/'
